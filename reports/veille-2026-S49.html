@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille marché, semaine 49 de 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f3f5f6;        /* fond « papier de rapport », froid */
+  --sheet: #fbfcfc;        /* surfaces de tableau */
+  --ink: #1b2430;          /* encre ardoise */
+  --ink-2: #5b6672;        /* texte secondaire */
+  --rule: #d3d9de;         /* filets */
+  --link: #005387;         /* bleu « obligation » ISO 7010 */
+  --display: "Barlow Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
+  --text: "Barlow", "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --paper: #141a20; --sheet: #1a2129; --ink: #e4e9ee; --ink-2: #a3aeb9; --rule: #2c3640; --link: #74b3e6;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #141a20; --sheet: #1a2129; --ink: #e4e9ee; --ink-2: #a3aeb9; --rule: #2c3640; --link: #74b3e6;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--text); }
+a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+
+.masthead { max-width: 1120px; margin: 0 auto; padding: 28px 24px 8px; }
+.product { margin: 0 0 18px; font-size: .95rem; color: var(--ink-2); }
+.issue { display: grid; grid-template-columns: auto 1fr; gap: 8px 28px; align-items: end; }
+.week { font: 700 clamp(4.5rem, 14vw, 8.5rem)/.8 var(--display); letter-spacing: -.02em; }
+.issue h1 { margin: 0 0 6px; font: 600 clamp(1.5rem, 3.2vw, 2.1rem)/1.15 var(--display); }
+.lede { margin: 0; max-width: 62ch; font-size: 1.12rem; color: var(--ink); }
+
+.layout { max-width: 1120px; margin: 0 auto; padding: 8px 24px 64px;
+          display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 48px; }
+.toc { position: sticky; top: 24px; align-self: start; padding-top: 34px; font-size: .95rem; }
+.toc p { margin: 0 0 8px; color: var(--ink-2); }
+.toc ul { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--rule); }
+.toc li { margin: 0; }
+.toc a { display: block; padding: 5px 0 5px 14px; margin-left: -2px; border-left: 2px solid transparent;
+         color: var(--ink); text-decoration: none; }
+.toc a:hover { border-left-color: var(--link); color: var(--link); }
+
+.content { min-width: 0; }
+.content h2 { margin: 44px 0 14px; padding-top: 12px; border-top: 2px solid var(--ink);
+              font: 600 1.85rem/1.1 var(--display); scroll-margin-top: 16px; }
+.content h3 { margin: 28px 0 8px; font: 600 1.25rem/1.2 var(--display); }
+.content p, .content ul, .content ol { max-width: 72ch; }
+.content ul { padding-left: 1.1em; }
+.content li { margin: 6px 0; }
+.content li::marker { color: var(--ink-2); }
+.content em { color: var(--ink-2); }
+blockquote { margin: 4px 0 12px; padding: 0 0 0 14px; border-left: 2px solid var(--rule); color: var(--ink-2); font-size: .97rem; }
+blockquote p { margin: 0; }
+
+.table-wrap { overflow-x: auto; margin: 10px 0 20px; background: var(--sheet); }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th { text-align: left; font-weight: 600; color: var(--ink-2); border-bottom: 2px solid var(--ink); white-space: nowrap; }
+th, td { padding: 9px 12px; vertical-align: top; }
+td { border-bottom: 1px solid var(--rule); }
+td:not(:first-child) { font-variant-numeric: tabular-nums; }
+tr:last-child td { border-bottom: none; }
+
+footer { max-width: 1120px; margin: 0 auto; padding: 0 24px 40px; color: var(--ink-2); font-size: .9rem; }
+footer p { margin: 0; padding-top: 14px; border-top: 1px solid var(--rule); }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; gap: 0; }
+  .toc { position: static; padding-top: 12px; }
+  .toc ul { display: flex; flex-wrap: wrap; gap: 4px 20px; border-left: none; }
+  .toc a { padding: 4px 0; margin: 0; border-left: none; text-decoration: underline; text-decoration-color: var(--rule); }
+}
+@media (max-width: 560px) {
+  .issue { grid-template-columns: 1fr; }
+  .masthead, .layout, footer { padding-left: 16px; padding-right: 16px; }
+}
+@media print {
+  body { background: #fff; }
+  .toc { display: none; }
+  .layout { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <p class="product">Reglo, veille du marché QHSE et RSE</p>
+  <div class="issue">
+    <span class="week" aria-hidden="true">S49</span>
+    <div>
+      <h1>Veille marché, semaine 49 de 2026</h1>
+      <p class="lede">Du 23 au 30 novembre 2026 : 24 articles retenus, 6 appels d'offres et 5 changements chez les concurrents.</p>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <nav class="toc" aria-label="Sommaire"><p>Sommaire</p><ul><li><a href="#a-retenir">À retenir</a></li><li><a href="#reglementation-europeenne">Réglementation européenne</a></li><li><a href="#presse-et-tendances">Presse et tendances</a></li><li><a href="#concurrents">Concurrents</a></li><li><a href="#marche">Marché</a></li><li><a href="#sinistralite-atmp">Sinistralité AT/MP</a></li><li><a href="#sources-et-methode">Sources et méthode</a></li></ul></nav>
+  <main class="content">
+
+<h2 id="a-retenir">À retenir</h2>
+<ul>
+<li><strong><a href="https://fr.finance.yahoo.com/actualites/astronergy-obtient-certification-ecovadis-platine-090000391.html" target="_blank" rel="noopener noreferrer">Astronergy obtient la certification EcoVadis Platine pour la deuxième année consécutive et se classe parmi le premier 1 % des meilleures entreprises mondiales</a></strong><br>
+  Yahoo Finance, 26/11/2026. <em>Normes, certifications &amp; labels.</em> Cite <strong>EcoVadis</strong>.</li>
+<li><strong><a href="https://www.actu-environnement.com/ae/news/directive-eaux-residuaires-urbaines-rep-europe-exemptions-produits-biodegradables-fin-cycle-vie-48860.php4" target="_blank" rel="noopener noreferrer">Directive eaux résiduaires urbaines : l'Europe consulte sur les exemptions à la REP</a></strong><br>
+  Actu-Environnement (déchets), 27/11/2026. <em>Environnement &amp; risques industriels, Réglementation &amp; conformité.</em></li>
+<li><strong><a href="https://www.maddyness.com/2026/11/25/duerp-startup-obligations-premier-salarie/" target="_blank" rel="noopener noreferrer">« Chez nous, il n'y a pas de risque » : l'idée reçue qui coûte cher aux start-up</a></strong><br>
+  Maddyness, 24/11/2026. <em>Santé, sécurité &amp; prévention.</em></li>
+<li><strong><a href="https://www.carenews.com/carenews-info/news/la-loi-sur-le-devoir-de-vigilance-transforme-t-elle-les-entreprises-sur-le-plan" target="_blank" rel="noopener noreferrer">La loi sur le devoir de vigilance transforme-t-elle les entreprises sur le plan social et environnemental ?</a></strong><br>
+  Carenews, 25/11/2026. <em>CSRD, VSME &amp; reporting durabilité.</em> Cite <strong>Utopies</strong>.</li>
+<li><strong><a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2593" target="_blank" rel="noopener noreferrer">Règlement (UE) 2026/2593 de la Commission du 25 novembre 2026 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil en ce qui concerne la créosote et les substances apparentées</a></strong><br>
+  EUR-Lex (Règlement), 25/11/2026. <em>Réglementation &amp; conformité.</em></li>
+</ul>
+<h2 id="reglementation-europeenne">Réglementation européenne</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Type</th>
+<th>Acte (EUR-Lex)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25/11/2026</td>
+<td>Règlement</td>
+<td><a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2593" target="_blank" rel="noopener noreferrer">Règlement (UE) 2026/2593 de la Commission du 25 novembre 2026 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil en ce q</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="presse-et-tendances">Presse et tendances</h2>
+<h3 id="sante-securite-prevention-10">Santé, sécurité &amp; prévention (10)</h3>
+<ul>
+<li><a href="https://www.maddyness.com/2026/11/25/duerp-startup-obligations-premier-salarie/" target="_blank" rel="noopener noreferrer">« Chez nous, il n'y a pas de risque » : l'idée reçue qui coûte cher aux start-up</a>, Maddyness (recherche d'actualité), 24/11/2026<blockquote>
+<p>Dès l’embauche de son premier salarié, une start-up doit établir un document unique d’évaluation des risques professionnels (DUERP). Au-delà de cette obligation légale, ce document permet d’identifier ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.lemonde.fr/vie-au-travail/article/2026/11/30/pour-prevenir-efficacement-les-troubles-psychologiques-et-le-stress-au-travail-mieux-vaut-s-interesser-au-travail-reel_6816640_6768900.html" target="_blank" rel="noopener noreferrer">Pour prévenir efficacement les troubles psychologiques et le stress au travail, mieux vaut s’intéresser au travail réel</a>, Le Monde (recherche d'actualité), 30/11/2026<blockquote>
+<p>CHRONIQUE. La part des entreprises françaises intégrant les risques psychosociaux dans leur évaluation des risques a augmenté, mais la part de celles qui ont pris des mesures concrètes pour les réduir ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.actu-environnement.com/ae/news/restriction-pas-comite-analyse-socio-economique-avis-final-reach-echa-48864.php4" target="_blank" rel="noopener noreferrer">Restriction des PFAS : le comité d'analyse socio-économique rend son avis final</a>, Actu-Environnement (risques) (presse spécialisée), 27/11/2026<blockquote>
+<p>Après le comité d'évaluation des risques (Rac) de l'Agence européenne des produits chimiques (Echa) en mars, c'est au tour du comité d'analyse socio-économique (Seac) de rendre son avis final sur la p...</p>
+</blockquote>
+</li>
+<li><a href="https://www.infirmiers.com/services/cadre-de-sante/prevention-des-risques-psychosociaux-linrs-propose-une-formation-en-ligne-gratuite" target="_blank" rel="noopener noreferrer">Prévention des risques psychosociaux : l’INRS propose une formation en ligne gratuite</a>, Infirmiers.com (recherche d'actualité), 25/11/2026<blockquote>
+<p>Stress chronique, violences internes ou externes, épuisement professionnel : le secteur de la santé demeure particulièrement exposé aux risques psychosociaux. Face à ces tensions, le déploiement d’org ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.charentelibre.fr/environnement/pollution/la-conviction-d-avoir-ete-empoisonnes-les-salaries-de-la-chimie-jusqu-a-huit-fois-plus-exposes-aux-pfas-31622562.php" target="_blank" rel="noopener noreferrer">«La conviction d’avoir été empoisonnés»: les salariés de la chimie jusqu’à huit fois plus exposés aux Pfas</a>, Charente Libre (recherche d'actualité), 23/11/2026<blockquote>
+<p>À ce stade, seuls deux salariés ont entrepris une démarche de reconnaissance de maladie professionnelle en 2025, dont l’un est décédé d’un cancer entre-temps.</p>
+</blockquote>
+</li>
+<li><a href="https://burkina24.com/2026/11/27/burkina-faso-a-kaya-la-cnss-recompense-9-entreprises-pour-leurs-efforts-en-sante-et-securite-au-travail/" target="_blank" rel="noopener noreferrer">Burkina Faso : A Kaya, la CNSS récompense 9 entreprises pour leurs efforts en santé et sécurité au travail</a>, Burkina 24 (recherche d'actualité), 27/11/2026<blockquote>
+<p>Les 72 heures de la 16e édition de la prévention des risques professionnels ont connu leur apothéose le vendredi 27 novembre 2026 à Kaya. Organisé par la Caisse nationale de sécurité sociale (CNSS), c ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.ladepeche.fr/2026/11/26/quels-risques-les-salaries-courent-ils-au-travail-une-enquete-inedite-leve-le-voile-sur-la-sante-dans-les-entreprises-toulousaines-13672604.php" target="_blank" rel="noopener noreferrer">Quels risques les salariés courent-ils au travail ? Une enquête inédite lève le voile sur la santé dans les entreprises toulousaines</a>, La Dépêche (recherche d'actualité), 26/11/2026<blockquote>
+<p>Prevaly, premier service de santé au travail en Occitanie qui couvre 420 000 salariés dans l'agglomération toulousaine, vient de publier son premier baromètre sur les risques de santé en entreprises.</p>
+</blockquote>
+</li>
+<li><a href="https://www.msn.com/fr-fr/actualite/societe/au-proc%C3%A8s-de-technip-pour-homicides-involontaires-autopsie-de-la-culture-du-surinvestissement/ar-AA2idFFX" target="_blank" rel="noopener noreferrer">Au procès de Technip pour homicides involontaires, autopsie de la "culture du surinvestissement"</a>, AFP via MSN (recherche d'actualité), 25/11/2026<blockquote>
+<p>Pas seulement une "affaire de sièges massants" mais une "question de vie ou de mort" : les risques psychosociaux au sein de Technip Energies France ont été au coeur de son procès à Nanterre pour trois ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.weka.fr/actualite/sante-et-securite-au-travail/article/relyens-dresse-le-panorama-de-la-sante-au-travail-des-agents-territoriaux-231191/" target="_blank" rel="noopener noreferrer">Relyens dresse le panorama de la santé au travail des agents territoriaux</a>, WEKA (recherche d'actualité), 25/11/2026<blockquote>
+<p>Relyens décrypte l’évolution de l’absentéisme pour raison de santé et dessine des pistes de prévention pour éclairer les décisions RH des collectivités territoriales.</p>
+</blockquote>
+</li>
+<li><a href="https://entrevue.fr/sante/maladie-professionnelle-pourquoi-un-certificat-medical-ne-suffit/" target="_blank" rel="noopener noreferrer">Maladie professionnelle : pourquoi un certificat médical ne suffit pas pour obtenir une reconnaissance</a>, Entrevue (recherche d'actualité), 24/11/2026<blockquote>
+<p>Lorsqu’un salarié développe une pathologie liée à son activité professionnelle, son médecin peut établir un certificat médical constatant la ...</p>
+</blockquote>
+</li>
+</ul>
+<h3 id="csrd-vsme-reporting-durabilite-7">CSRD, VSME &amp; reporting durabilité (7)</h3>
+<ul>
+<li><a href="https://www.carenews.com/carenews-info/news/la-loi-sur-le-devoir-de-vigilance-transforme-t-elle-les-entreprises-sur-le-plan" target="_blank" rel="noopener noreferrer">La loi sur le devoir de vigilance transforme-t-elle les entreprises sur le plan social et environnemental ?</a>, Carenews (recherche d'actualité), 25/11/2026<blockquote>
+<p>Le cabinet de conseil Utopies a analysé 34 plans de vigilances publié par des entreprises du CAC 40 au titre de l'exercice 2025. « Ce qu'il manque sans doute, c'est de montrer que ce dispositif est ...</p>
+</blockquote>
+</li>
+<li><a href="https://solutions.lesechos.fr/financement-compta-assurance/gestion-comptes/de-la-vsme-a-la-vs-quand-le-reporting-extra-financier-devient-un-moteur-de-performance-pour-les-pme/" target="_blank" rel="noopener noreferrer">De la VSME à la VS : quand le reporting extra-financier devient un moteur de performance pour les PME</a>, Les Echos Solutions (recherche d'actualité), 23/11/2026<blockquote>
+<p>Longtemps perçu comme une contrainte administrative supplémentaire, le reporting de durabilité change de visage. Avec l’adoption du standard volontaire européen (VS, Voluntary Standard), les PME ...</p>
+</blockquote>
+</li>
+<li><a href="https://refrance.fr/devoir-de-vigilance-utopies-ausculte-les-pratiques-reelles-du-cac-40/" target="_blank" rel="noopener noreferrer">Devoir de vigilance : UTOPIES ausculte les pratiques réelles du CAC 40</a>, refrance (recherche d'actualité), 23/11/2026<blockquote>
+<p>Près de dix ans après l'adoption de la loi française sur le devoir de vigilance, le cabinet UTOPIES publie une étude approfondie sur les plans de vigilance ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.novethic.fr/finance-durable/reglementation/commission-europeenne-criteres-revises-taxonomie-2026" target="_blank" rel="noopener noreferrer">Omnibus I : La Commission européenne adopte les critères simplifiés de la taxonomie</a>, Novethic (presse), 27/11/2026<blockquote>
+<p>La Commission européenne poursuit son chantier de simplification de la taxonomie verte. Après avoir allégé les obligations de reporting des entreprises en 2025 dans le cadre de l'Omnibus I, la Commission a adopté jeudi 26 novembre deux actes délégués révisant les critères…</p>
+</blockquote>
+</li>
+<li><a href="https://cryptoast.fr/arnaque-faux-revolut-121000-euros-responsabilite-banques/" target="_blank" rel="noopener noreferrer">Arnaquée de 121 000 euros par un faux Revolut, elle est condamnée à verser 7 500 euros à ses banques</a>, Cryptoast (recherche d'actualité), 29/11/2026<blockquote>
+<p>Arnaquée de 121 000 euros par un faux Revolut, une épargnante échoue à faire condamner ses banques pour manquement à leur devoir de vigilance.</p>
+</blockquote>
+</li>
+<li><a href="https://www.ici.fr/centre-val-de-loire/cher-18/bourges/mbda-le-fabricant-de-missile-a-bourges-assigne-en-justice-pour-ses-liens-avec-des-bombardements-a-gaza-2163507" target="_blank" rel="noopener noreferrer">MBDA, le fabricant de missiles à Bourges assigné en justice pour ses liens avec des bombardements à Gaza</a>, ici (recherche d'actualité), 23/11/2026<blockquote>
+<p>Le missilier beruyer est assigné en justice pour des manquements à son "devoir de vigilance". Trois associations et une société actionnaire d’Airbus l’accusent d’avoir fourni des composants utilisés d ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.20minutes.fr/justice/4265223-20261123-gaza-fabricant-francais-missiles-mbda-assigne-justice-avoir-fourni-pieces-armes-israel" target="_blank" rel="noopener noreferrer">Gaza : Le fabricant français de missiles MBDA assigné en justice pour avoir fourni des pièces d’armes à Israël</a>, 20 Minutes (recherche d'actualité), 23/11/2026<blockquote>
+<p>Le missilier MBDA, filiale d’Airbus, est assigné en justice pour manquement à son devoir de vigilance. Des associations lui reprochent d’avoir fourni des pièces utilisées par Israël à Gaza ...</p>
+</blockquote>
+</li>
+</ul>
+<h3 id="normes-certifications-labels-3">Normes, certifications &amp; labels (3)</h3>
+<ul>
+<li><a href="https://fr.finance.yahoo.com/actualites/astronergy-obtient-certification-ecovadis-platine-090000391.html" target="_blank" rel="noopener noreferrer">Astronergy obtient la certification EcoVadis Platine pour la deuxième année consécutive et se classe parmi le premier 1 % des meilleures entreprises mondiales</a>, Yahoo Finance (recherche d'actualité), 26/11/2026<blockquote>
+<p>Astronergy a de nouveau reçu la médaille de platine EcoVadis au niveau du groupe, la plaçant parmi le premier 1 % des entreprises au monde évaluées en matière de durabilité. Avec un score de 90, contr ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.voxlog.fr/actualite/11368/star-service-renforce-et-certifie-sa-strategie-environnementale" target="_blank" rel="noopener noreferrer">Star Service renforce et certifie sa stratégie environnementale</a>, Voxlog (recherche d'actualité), 27/11/2026<blockquote>
+<p>Star Service renouvelle sa certification ISO 14001 sur neuf de ses sites en France. Cette norme de référence internationale justifie de la mise en place d’un sy ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.zonebourse.com/actualite-bourse/siav-obtient-sa-premiere-certification-environnementale-iso-14001-ce7851dad08af123" target="_blank" rel="noopener noreferrer">Siav obtient sa première certification environnementale ISO 14001</a>, Zonebourse (recherche d'actualité), 24/11/2026<blockquote>
+<p>Siav Spa a annoncé mardi avoir obtenu la certification ISO 14001, la norme internationale de référence pour les systèmes de management environnemental. Comme l’a expliqué la société dans ...</p>
+</blockquote>
+</li>
+</ul>
+<h3 id="environnement-risques-industriels-1">Environnement &amp; risques industriels (1)</h3>
+<ul>
+<li><a href="https://www.actu-environnement.com/ae/news/directive-eaux-residuaires-urbaines-rep-europe-exemptions-produits-biodegradables-fin-cycle-vie-48860.php4" target="_blank" rel="noopener noreferrer">Directive eaux résiduaires urbaines : l'Europe consulte sur les exemptions à la REP</a>, Actu-Environnement (déchets) (presse spécialisée), 27/11/2026<blockquote>
+<p>Comment gérer les demandes d'exemptions à la responsabilité élargie du producteur (REP) mise en place par la Directive eaux résiduaires urbaines sur les micropolluants ? C'est pour mieux répondre à ce...</p>
+</blockquote>
+</li>
+</ul>
+<p><strong>Concurrents cités dans la presse :</strong> Utopies (2), EcoVadis (1)</p>
+<h2 id="concurrents">Concurrents</h2>
+<h3 id="annonces-legales-bodacc">Annonces légales (BODACC)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Concurrent</th>
+<th>Annonce</th>
+<th>Détail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>24/11/2026</td>
+<td>Red-on-line</td>
+<td><a href="https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602252805" target="_blank" rel="noopener noreferrer">Ventes et cessions</a></td>
+<td>AVIS DE PROJET DE FUSION RED-ON-LINE Société par actions simplifiée Au capital de : 4 027 408,00 EUR Siège social 20 Rue des Aqueducs 94250 Gentilly N° RCS 425</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="publications-des-concurrents">Publications des concurrents</h3>
+<ul>
+<li><a href="https://www.preventeo.com/fr/nouveau-bilan-carbone-preventeo/" target="_blank" rel="noopener noreferrer">Nouveau Bilan Carbone PREVENTEO</a>, Preventeo, 27/11/2026</li>
+<li><a href="https://www.preventeo.com/fr/rapport-rse-preventeo/" target="_blank" rel="noopener noreferrer">Rapport RSE PREVENTEO</a>, Preventeo, 27/11/2026</li>
+</ul>
+<h3 id="changements-sur-leurs-sites">Changements sur leurs sites</h3>
+<p><strong>EcoVadis</strong> (https://ecovadis.com), <strong>mention de prix modifiée</strong>
+<em>Détecté le 30/11/2026 : 184 ligne(s) ajoutée(s), 114 retirée(s).</em>
+- ➕ Nederlands (NL)
+- ➕ English (EN)
+- ➕ Français (FR)
+- ➕ Deutsch (DE)
+- ➕ Italiano (IT)
+- ➕ 日本語 (JA)
+- ➕ Português (PT-BR)
+- ➕ Español (ES)
+- ➖ Procurement and Resilience
+- ➖ Direct Worker Engagement
+- ➖ Risk Management Overview
+- ➖ Risk Mapping and Disclosure
+- ➖ Supplier Questionnaires</p>
+<p><strong>Sweep</strong> (https://www.sweep.net)
+<em>Détecté le 30/11/2026 : 3 ligne(s) ajoutée(s), 3 retirée(s).</em>
+- ➕ What is a Digital Product Passport (DPP)?
+- ➕ EPR fees and packaging design: Turning material data into cost decisions
+- ➕ EPR CoPilot
+- ➖ 4 steps to calculate your Scope 3 emissions
+- ➖ Product carbon footprints at scale: A practical guide for manufacturers
+- ➖ PCF vs LCA: Which assessment does your business need?</p>
+<p><strong>BlueKanGo</strong> (https://www.bluekango.com)
+<em>Détecté le 30/11/2026 : 7 ligne(s) ajoutée(s), 14 retirée(s).</em>
+- ➕ Évènements
+- ➕ BlueKanGo participe à l'European Cyber Week 2026 à Rennes
+- ➕ Publié le 10 novembre 2026
+- ➕ Guides et infographies
+- ➕ Guide DUERP - Faire de votre DUERP un pilier de votre gestion des risques globale
+- ➕ Replays webinaires
+- ➕ DUERP 2026 : Comment concilier évolution réglementaire et efficacité opérationnelle ?
+- ➖ Webinaire le 26/11/26 - DUERP 2026 : Comment concilier évolution réglementaire et efficacité opérationnelle ?
+- ➖ S'inscrire au webinaire
+- ➖ Fermer la bannière
+- ➖ Webinaire
+- ➖ 24 novembre 2026</p>
+<p><strong>Preventeo</strong> (https://www.preventeo.com)
+<em>Détecté le 30/11/2026 : 5 ligne(s) ajoutée(s), 4 retirée(s).</em>
+- ➕ Rapport RSE PREVENTEO
+- ➕ À travers ce rapport, PREVENTEO partage ses engagements, ses actions et ses perspectives en matière de responsabilité sociétale, dans [...]
+- ➕ Nouveau Bilan Carbone PREVENTEO
+- ➕ Mesurer notre empreinte carbone, mieux comprendre notre impact environnemental et identifier nos leviers de réduction : une étape essentielle [...]
+- ➕ RAPPORT RSE
+- ➖ Bilan Carbone PREVENTEO
+- ➖ Dans un contexte où la réduction des émissions de gaz à effet de serre (GES) devient un enjeu [...]
+- ➖ Découvrez notre nouvelle Charte Ethique
+- ➖ PREVENTEO présente sa nouvelle charte éthique, un document qui formalise les valeurs et comportements que nous souhaitons promouvoir : [...]</p>
+<p><strong>ZEI</strong> (https://zei-world.com)
+<em>Détecté le 30/11/2026 : 1 ligne(s) ajoutée(s), 1 retirée(s).</em>
+- ➕ sur 45 avis clients
+- ➖ sur 39 avis clients</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Concurrent</th>
+<th>Page suivie</th>
+<th>Suivie depuis</th>
+<th>Versions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agence Déclic</td>
+<td>https://www.agence-declic.fr</td>
+<td>13/10/2026</td>
+<td>2</td>
+</tr>
+<tr>
+<td>BlueKanGo</td>
+<td>https://www.bluekango.com</td>
+<td>12/10/2026</td>
+<td>5</td>
+</tr>
+<tr>
+<td>EcoVadis</td>
+<td>https://ecovadis.com</td>
+<td>12/10/2026</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Goodwill Management</td>
+<td>https://goodwill-management.com</td>
+<td>13/10/2026</td>
+<td>3</td>
+</tr>
+<tr>
+<td>ORKI</td>
+<td>https://orki.green</td>
+<td>13/10/2026</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Preventeo</td>
+<td>https://www.preventeo.com</td>
+<td>12/10/2026</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Qualios</td>
+<td>https://www.qualios.com</td>
+<td>12/10/2026</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Red-on-line</td>
+<td>https://www.red-on-line.com</td>
+<td>12/10/2026</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Sweep</td>
+<td>https://www.sweep.net</td>
+<td>12/10/2026</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Utopies</td>
+<td>https://utopies.com</td>
+<td>13/10/2026</td>
+<td>5</td>
+</tr>
+<tr>
+<td>ZEI</td>
+<td>https://zei-world.com</td>
+<td>13/10/2026</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="marche">Marché</h2>
+<h3 id="entreprises-du-regime-general-par-taille-2024">Entreprises du régime général par taille (2024)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tranche d'effectif</th>
+<th>Entreprises</th>
+<th>Salariés</th>
+<th>Évol. vs 2023</th>
+<th>Cible</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Moins de 10</td>
+<td>2 070 273</td>
+<td>4 915 943</td>
+<td>+0,2 %</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>10-19</strong></td>
+<td>182 696</td>
+<td>2 440 785</td>
+<td>-0,2 %</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>20-49</strong></td>
+<td>117 047</td>
+<td>3 560 349</td>
+<td>+0,4 %</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>50-149</strong></td>
+<td>48 126</td>
+<td>3 853 242</td>
+<td>-0,0 %</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>150-199</strong></td>
+<td>5 358</td>
+<td>919 778</td>
+<td>+1,1 %</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>200-499</strong></td>
+<td>7 954</td>
+<td>2 339 622</td>
+<td>+0,2 %</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>500 et plus</td>
+<td>2 463</td>
+<td>2 769 849</td>
+<td>+2,8 %</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Entreprises dans les tranches ciblées : 361 181</strong></p>
+<p><em>Marché adressable en € : renseigner <code>market.annual_price_by_size_order</code> dans <code>config.yaml</code>.</em></p>
+<h3 id="entreprises-ciblees-par-secteur-croisees-avec-la-sinistralite-2024">Entreprises ciblées par secteur, croisées avec la sinistralité (2024)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Secteur (NAF)</th>
+<th>Entreprises ciblées</th>
+<th>Indice de fréquence AT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Commerce ; réparation d'automobiles et de motocycles (G)</td>
+<td>63 506</td>
+<td>26,4</td>
+</tr>
+<tr>
+<td>Santé humaine et action sociale (Q)</td>
+<td>39 390</td>
+<td>42,5</td>
+</tr>
+<tr>
+<td>Industrie manufacturière (C)</td>
+<td>39 259</td>
+<td>24,5</td>
+</tr>
+<tr>
+<td>Construction (F)</td>
+<td>36 559</td>
+<td>41,2</td>
+</tr>
+<tr>
+<td>Hébergement et restauration (I)</td>
+<td>30 854</td>
+<td>27,2</td>
+</tr>
+<tr>
+<td>Activités de services administratifs et de soutien (N)</td>
+<td>30 050</td>
+<td>33,9</td>
+</tr>
+<tr>
+<td>Activités spécialisées, scientifiques et techniques (M)</td>
+<td>29 825</td>
+<td>5,8</td>
+</tr>
+<tr>
+<td>Transports et entreposage (H)</td>
+<td>18 888</td>
+<td>46,7</td>
+</tr>
+<tr>
+<td>Information et communication (J)</td>
+<td>13 474</td>
+<td>3,3</td>
+</tr>
+<tr>
+<td>Activités financières et d'assurance (K)</td>
+<td>10 994</td>
+<td>3,7</td>
+</tr>
+<tr>
+<td>Administration publique (O)</td>
+<td>10 176</td>
+<td>15,1</td>
+</tr>
+<tr>
+<td>Enseignement (P)</td>
+<td>8 976</td>
+<td>10,3</td>
+</tr>
+<tr>
+<td>Autres activités de services (S)</td>
+<td>7 883</td>
+<td>18,5</td>
+</tr>
+<tr>
+<td>Arts, spectacles et activités récréatives (R)</td>
+<td>5 193</td>
+<td>40,0</td>
+</tr>
+<tr>
+<td>Activités immobilières (L)</td>
+<td>4 297</td>
+<td>14,2</td>
+</tr>
+<tr>
+<td>Production et distribution d'eau ; assainissement, gestion des déchets et dépollution (E)</td>
+<td>3 954</td>
+<td>37,1</td>
+</tr>
+<tr>
+<td>Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné (D)</td>
+<td>769</td>
+<td>5,8</td>
+</tr>
+<tr>
+<td>Industries extractives (B)</td>
+<td>600</td>
+<td>27,8</td>
+</tr>
+<tr>
+<td>Agriculture, sylviculture et pêche (A)</td>
+<td>260</td>
+<td>27,0</td>
+</tr>
+<tr>
+<td>Activités extra-territoriales (U)</td>
+<td>154</td>
+<td>7,5</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="appels-doffres-publics-qhse-rse-boamp-6-sur-la-periode">Appels d'offres publics QHSE / RSE (BOAMP, 6 sur la période)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Objet</th>
+<th>Acheteur</th>
+<th>Nature</th>
+<th>Titulaire(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>29/11/2026</td>
+<td><a href="https://www.boamp.fr/pages/avis/?q=idweb:26-115359" target="_blank" rel="noopener noreferrer">Formations professionnelles aux métiers de la sécurité privée</a></td>
+<td>Tisséo Voyageurs</td>
+<td>Avis de marché</td>
+<td>—</td>
+</tr>
+<tr>
+<td>27/11/2026</td>
+<td><a href="https://www.boamp.fr/pages/avis/?q=idweb:26-114754" target="_blank" rel="noopener noreferrer">ACCORD-CADRE DE PRESTATIONS DE VEILLE ET SAISIE INFORMATIQUE DE TEXTES REGLEMENTAIRES ET L</a></td>
+<td>INERIS</td>
+<td>Avis de marché</td>
+<td>—</td>
+</tr>
+<tr>
+<td>26/11/2026</td>
+<td><a href="https://www.boamp.fr/pages/avis/?q=idweb:26-113956" target="_blank" rel="noopener noreferrer">Formation à la prévention du risque lié à l'amiante</a></td>
+<td>Nantes Métropole</td>
+<td>Résultat de marché</td>
+<td>BATI CONSEIL ET FORMATION OUEST</td>
+</tr>
+<tr>
+<td>25/11/2026</td>
+<td><a href="https://www.boamp.fr/pages/avis/?q=idweb:26-114392" target="_blank" rel="noopener noreferrer">Vérification périodiques ou ponctuelles réglementaires des installation et équipements tec</a></td>
+<td>Ville de Plaisir</td>
+<td>Avis de marché</td>
+<td>—</td>
+</tr>
+<tr>
+<td>24/11/2026</td>
+<td><a href="https://www.boamp.fr/pages/avis/?q=idweb:26-113424" target="_blank" rel="noopener noreferrer">Actions de sensibilisation sur la thématique du handicap et des risques psychosociaux</a></td>
+<td>Région Provence-Alpes-Côte d'Azur</td>
+<td>Résultat de marché</td>
+<td>INSTITUT ENSEIGNEMENT SUP TRAVAIL SOCIAL, EXECO</td>
+</tr>
+<tr>
+<td>24/11/2026</td>
+<td><a href="https://www.boamp.fr/pages/avis/?q=idweb:26-114038" target="_blank" rel="noopener noreferrer">Le présent accord-cadre a pour objet la formation des agents de la Région Provence-Alpes-C</a></td>
+<td>Région Provence-Alpes-Côte d'Azur</td>
+<td>Résultat de marché</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sinistralite-atmp">Sinistralité AT/MP</h2>
+<p><strong>France entière (2024) :</strong> 549 614 accidents du travail, indice de fréquence 26,4 pour 1 000 salariés ; 50 598 maladies professionnelles (+6,7 % vs 2023).</p>
+<p>Secteurs les plus exposés (indice de fréquence AT, 2024) :</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Secteur (NAF)</th>
+<th>Indice de fréquence AT</th>
+<th>Évol. vs 2023</th>
+<th>AT</th>
+<th>MP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Transports et entreposage (H)</td>
+<td>46,7</td>
+<td>-0,8</td>
+<td>57 848</td>
+<td>2 679</td>
+</tr>
+<tr>
+<td>Santé humaine et action sociale (Q)</td>
+<td>42,5</td>
+<td>+1,0</td>
+<td>96 811</td>
+<td>6 260</td>
+</tr>
+<tr>
+<td>Construction (F)</td>
+<td>41,2</td>
+<td>-1,7</td>
+<td>68 430</td>
+<td>7 022</td>
+</tr>
+<tr>
+<td>Arts, spectacles et activités récréatives (R)</td>
+<td>40,0</td>
+<td>-1,1</td>
+<td>12 506</td>
+<td>220</td>
+</tr>
+<tr>
+<td>Production et distribution d'eau ; assainissement, gestion des déchets et dépollution (E)</td>
+<td>37,1</td>
+<td>+0,4</td>
+<td>6 595</td>
+<td>446</td>
+</tr>
+<tr>
+<td>Activités de services administratifs et de soutien (N)</td>
+<td>33,9</td>
+<td>-2,5</td>
+<td>67 726</td>
+<td>3 958</td>
+</tr>
+<tr>
+<td>Industries extractives (B)</td>
+<td>27,8</td>
+<td>+1,0</td>
+<td>563</td>
+<td>75</td>
+</tr>
+<tr>
+<td>Hébergement et restauration (I)</td>
+<td>27,2</td>
+<td>-0,2</td>
+<td>34 725</td>
+<td>2 405</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sources-et-methode">Sources et méthode</h2>
+<p>Dernière collecte : 30/11/2026.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Volet</th>
+<th>Source</th>
+<th>État</th>
+<th>Détail</th>
+<th>Relevé le</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Presse</td>
+<td>Novethic</td>
+<td>✅</td>
+<td>lus 10, retenus 1, nouveaux 1</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>L'Info Durable</td>
+<td>✅</td>
+<td>lus 20, retenus 0, nouveaux 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Actu-Environnement</td>
+<td>✅</td>
+<td>lus 7, retenus 0, nouveaux 0</td>
+<td>13/10/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Qualiblog</td>
+<td>✅</td>
+<td>lus 10, retenus 0, nouveaux 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>L'Usine Nouvelle</td>
+<td>❌</td>
+<td>interdit par robots.txt : suivi manuel</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Maddyness</td>
+<td>✅</td>
+<td>lus 10, retenus 0, nouveaux 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>FrenchWeb</td>
+<td>✅</td>
+<td>lus 30, retenus 0, nouveaux 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>CNIL</td>
+<td>✅</td>
+<td>lus 10, retenus 0, nouveaux 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>ANACT</td>
+<td>✅</td>
+<td>lus 60, retenus 3, nouveaux 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Actu-Environnement (risques)</td>
+<td>✅</td>
+<td>lus 20, retenus 2, nouveaux 1</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Actu-Environnement (déchets)</td>
+<td>✅</td>
+<td>lus 20, retenus 2, nouveaux 1</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Actu-Environnement (énergie)</td>
+<td>✅</td>
+<td>lus 20, retenus 0, nouveaux 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Blog BlueKanGo</td>
+<td>✅</td>
+<td>lus 12, retenus 3, nouveaux 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Blog Preventeo</td>
+<td>✅</td>
+<td>lus 10, retenus 2, nouveaux 2</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Bing News (recherches)</td>
+<td>✅</td>
+<td>requêtes 42, lus 199, retenus 39, nouveaux 18, échecs 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Blog Utopies</td>
+<td>✅</td>
+<td>lus 0, retenus 0, nouveaux 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Blog Agence Déclic</td>
+<td>✅</td>
+<td>lus 10, retenus 2, nouveaux 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Red-on-line (https://www.red-on-line.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Preventeo (https://www.preventeo.com)</td>
+<td>✅</td>
+<td>modifiée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Tennaxia (https://www.tennaxia.com)</td>
+<td>❌</td>
+<td>accès refusé aux robots (403) : suivi manuel</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BlueKanGo (https://www.bluekango.com)</td>
+<td>✅</td>
+<td>modifiée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Ennov (https://www.ennov.com)</td>
+<td>❌</td>
+<td>accès refusé aux robots (403) : suivi manuel</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Qualios (https://www.qualios.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Greenly (https://www.greenly.earth)</td>
+<td>❌</td>
+<td>accès refusé aux robots (403) : suivi manuel</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Sweep (https://www.sweep.net)</td>
+<td>✅</td>
+<td>modifiée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>EcoVadis (https://ecovadis.com)</td>
+<td>✅</td>
+<td>modifiée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Red-on-line</td>
+<td>✅</td>
+<td>annonces 2, nouvelles 1</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Preventeo</td>
+<td>✅</td>
+<td>annonces 3, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Tennaxia</td>
+<td>✅</td>
+<td>annonces 0, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC BlueKanGo</td>
+<td>✅</td>
+<td>annonces 1, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Ennov</td>
+<td>✅</td>
+<td>annonces 3, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Qualios</td>
+<td>✅</td>
+<td>annonces 2, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Qontinua</td>
+<td>✅</td>
+<td>annonces 0, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Sweep</td>
+<td>✅</td>
+<td>annonces 0, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC EcoVadis</td>
+<td>✅</td>
+<td>annonces 4, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>ZEI (https://zei-world.com)</td>
+<td>✅</td>
+<td>modifiée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>ORKI (https://orki.green)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Goodwill Management (https://goodwill-management.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Utopies (https://utopies.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Agence Déclic (https://www.agence-declic.fr)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC ZEI</td>
+<td>✅</td>
+<td>annonces 2, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC ORKI</td>
+<td>✅</td>
+<td>annonces 1, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Goodwill Management</td>
+<td>✅</td>
+<td>annonces 1, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Ecolearn</td>
+<td>✅</td>
+<td>annonces 2, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Utopies</td>
+<td>✅</td>
+<td>annonces 0, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Agence Déclic</td>
+<td>✅</td>
+<td>annonces 1, nouvelles 0</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Marché</td>
+<td>Assurance Maladie (taille du marché)</td>
+<td>❌</td>
+<td>HTTPError: 404 Client Error: Not Found for url: https://data.ameli.fr/api/explore/v2.1/catalog/datasets/entreprises-et-salaries-par-taille-d-entreprise-et-secteur-d-activite-naf-1-et-naf-5/records?sel</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Marché</td>
+<td>BOAMP (appels d'offres)</td>
+<td>✅</td>
+<td>avis 97, nouveaux 6</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Marché</td>
+<td>France Travail (offres d'emploi)</td>
+<td>⏸</td>
+<td>non configuré (FT_CLIENT_ID / FT_CLIENT_SECRET absents)</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>AT/MP</td>
+<td>Assurance Maladie (sinistralité)</td>
+<td>❌</td>
+<td>HTTPError: 404 Client Error: Not Found for url: https://data.ameli.fr/api/explore/v2.1/catalog/datasets/sinistralite-par-secteur-d-activite-concerne-naf-1/records?select=annee&amp;order_by=annee+desc&amp;limi</td>
+<td>30/11/2026</td>
+</tr>
+<tr>
+<td>Réglementation</td>
+<td>EUR-Lex</td>
+<td>✅</td>
+<td>actes 14, nouveaux 1</td>
+<td>30/11/2026</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Presse</strong> : flux RSS spécialisés et recherches d'actualité Bing News, robots.txt respecté ; seuls le titre, le lien et un court extrait sont conservés (droit voisin de la presse).</li>
+<li><strong>Réglementation</strong> : actes et propositions publiés sur EUR-Lex (point d'accès SPARQL de l'Office des publications), filtrés par sujets et textes de référence.</li>
+<li><strong>Annonces légales</strong> : BODACC (DILA), par numéro SIREN des concurrents.</li>
+<li><strong>Classement</strong> : mots-clés par thème (<code>config.yaml</code>), sans IA générative ; un article est retenu s'il touche un thème « coeur » (ou cite un concurrent) et atteint un score minimal ; les articles en anglais et trop anciens sont écartés.</li>
+<li><strong>Concurrents</strong> : comparaison du texte visible des pages publiques entre deux collectes.</li>
+<li><strong>Marché &amp; AT/MP</strong> : open data Assurance Maladie (data.ameli.fr), régime général ; BOAMP (DILA) ; France Travail si configuré.</li>
+<li><strong>Limites</strong> : le régime général exclut le régime agricole (MSA), d'où le faible poids du secteur A ; la somme des secteurs peut différer légèrement du total national (secteurs non renseignés, secret statistique).</li>
+<li>Les chiffres sont des <strong>données brutes datées</strong> : leur interprétation relève de l'équipe.</li>
+</ul>
+  </main>
+</div>
+<footer><p>Généré automatiquement le 30/11/2026 à 21:54 à partir de données publiques datées. L'interprétation revient à l'équipe Reglo.</p></footer>
+</body>
+</html>
