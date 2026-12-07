@@ -1,0 +1,1115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille marché, semaine 50 de 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f3f5f6;        /* fond « papier de rapport », froid */
+  --sheet: #fbfcfc;        /* surfaces de tableau */
+  --ink: #1b2430;          /* encre ardoise */
+  --ink-2: #5b6672;        /* texte secondaire */
+  --rule: #d3d9de;         /* filets */
+  --link: #005387;         /* bleu « obligation » ISO 7010 */
+  --display: "Barlow Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
+  --text: "Barlow", "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --paper: #141a20; --sheet: #1a2129; --ink: #e4e9ee; --ink-2: #a3aeb9; --rule: #2c3640; --link: #74b3e6;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #141a20; --sheet: #1a2129; --ink: #e4e9ee; --ink-2: #a3aeb9; --rule: #2c3640; --link: #74b3e6;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--text); }
+a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+
+.masthead { max-width: 1120px; margin: 0 auto; padding: 28px 24px 8px; }
+.product { margin: 0 0 18px; font-size: .95rem; color: var(--ink-2); }
+.issue { display: grid; grid-template-columns: auto 1fr; gap: 8px 28px; align-items: end; }
+.week { font: 700 clamp(4.5rem, 14vw, 8.5rem)/.8 var(--display); letter-spacing: -.02em; }
+.issue h1 { margin: 0 0 6px; font: 600 clamp(1.5rem, 3.2vw, 2.1rem)/1.15 var(--display); }
+.lede { margin: 0; max-width: 62ch; font-size: 1.12rem; color: var(--ink); }
+
+.layout { max-width: 1120px; margin: 0 auto; padding: 8px 24px 64px;
+          display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 48px; }
+.toc { position: sticky; top: 24px; align-self: start; padding-top: 34px; font-size: .95rem; }
+.toc p { margin: 0 0 8px; color: var(--ink-2); }
+.toc ul { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--rule); }
+.toc li { margin: 0; }
+.toc a { display: block; padding: 5px 0 5px 14px; margin-left: -2px; border-left: 2px solid transparent;
+         color: var(--ink); text-decoration: none; }
+.toc a:hover { border-left-color: var(--link); color: var(--link); }
+
+.content { min-width: 0; }
+.content h2 { margin: 44px 0 14px; padding-top: 12px; border-top: 2px solid var(--ink);
+              font: 600 1.85rem/1.1 var(--display); scroll-margin-top: 16px; }
+.content h3 { margin: 28px 0 8px; font: 600 1.25rem/1.2 var(--display); }
+.content p, .content ul, .content ol { max-width: 72ch; }
+.content ul { padding-left: 1.1em; }
+.content li { margin: 6px 0; }
+.content li::marker { color: var(--ink-2); }
+.content em { color: var(--ink-2); }
+blockquote { margin: 4px 0 12px; padding: 0 0 0 14px; border-left: 2px solid var(--rule); color: var(--ink-2); font-size: .97rem; }
+blockquote p { margin: 0; }
+
+.table-wrap { overflow-x: auto; margin: 10px 0 20px; background: var(--sheet); }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th { text-align: left; font-weight: 600; color: var(--ink-2); border-bottom: 2px solid var(--ink); white-space: nowrap; }
+th, td { padding: 9px 12px; vertical-align: top; }
+td { border-bottom: 1px solid var(--rule); }
+td:not(:first-child) { font-variant-numeric: tabular-nums; }
+tr:last-child td { border-bottom: none; }
+
+footer { max-width: 1120px; margin: 0 auto; padding: 0 24px 40px; color: var(--ink-2); font-size: .9rem; }
+footer p { margin: 0; padding-top: 14px; border-top: 1px solid var(--rule); }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; gap: 0; }
+  .toc { position: static; padding-top: 12px; }
+  .toc ul { display: flex; flex-wrap: wrap; gap: 4px 20px; border-left: none; }
+  .toc a { padding: 4px 0; margin: 0; border-left: none; text-decoration: underline; text-decoration-color: var(--rule); }
+}
+@media (max-width: 560px) {
+  .issue { grid-template-columns: 1fr; }
+  .masthead, .layout, footer { padding-left: 16px; padding-right: 16px; }
+}
+@media print {
+  body { background: #fff; }
+  .toc { display: none; }
+  .layout { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <p class="product">Reglo, veille du marché QHSE et RSE</p>
+  <div class="issue">
+    <span class="week" aria-hidden="true">S50</span>
+    <div>
+      <h1>Veille marché, semaine 50 de 2026</h1>
+      <p class="lede">Du 30 novembre au 7 décembre 2026 : 29 articles retenus, 2 appels d'offres et 10 changements chez les concurrents.</p>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <nav class="toc" aria-label="Sommaire"><p>Sommaire</p><ul><li><a href="#a-retenir">À retenir</a></li><li><a href="#reglementation-europeenne">Réglementation européenne</a></li><li><a href="#presse-et-tendances">Presse et tendances</a></li><li><a href="#concurrents">Concurrents</a></li><li><a href="#marche">Marché</a></li><li><a href="#sinistralite-atmp">Sinistralité AT/MP</a></li><li><a href="#sources-et-methode">Sources et méthode</a></li></ul></nav>
+  <main class="content">
+
+<h2 id="a-retenir">À retenir</h2>
+<ul>
+<li><strong><a href="https://www.lemondedudroit.fr/deals/93096-cms-francis-lefebvre-conseil-tennaxia-acquisition-societe-traace-greentech-specialisee-gestion-empreinte-carbone.html?acm=_2037" target="_blank" rel="noopener noreferrer">Offre tardive de l'assureur : quand débute le doublement des intérêts ?</a></strong><br>
+  Le Monde du Droit, 01/12/2026. <em>Normes, certifications &amp; labels, Solutions &amp; acteurs du marché, Contexte (RSE, ESG, numérique).</em> Cite <strong>Tennaxia</strong>.</li>
+<li><strong><a href="https://www.franceinfo.fr/sante/cancer/les-deputes-adoptent-a-l-unanimite-une-resolution-pour-faciliter-la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle_8312577.html" target="_blank" rel="noopener noreferrer">Les députés adoptent à l'unanimité une résolution pour faciliter la reconnaissance du cancer du sein comme maladie professionnelle</a></strong><br>
+  France Info, 03/12/2026. <em>Santé, sécurité &amp; prévention, Réglementation &amp; conformité.</em></li>
+<li><strong><a href="https://www.sudouest.fr/sante/cancer/cancer-du-sein/cancer-du-sein-l-assemblee-nationale-unanime-pour-faciliter-sa-reconnaissance-comme-maladie-professionnelle-31766927.php" target="_blank" rel="noopener noreferrer">Cancer du sein : l’Assemblée nationale unanime pour faciliter sa reconnaissance comme maladie professionnelle</a></strong><br>
+  Sud Ouest, 03/12/2026. <em>Santé, sécurité &amp; prévention, Réglementation &amp; conformité.</em></li>
+<li><strong><a href="https://www.novethic.fr/economie-et-social/transformation-de-leconomie/bonnes-pratiques-csrd-des-objectifs-alignes-sur-la-taxonomie-chez-dassault-systemes-2-3" target="_blank" rel="noopener noreferrer">Bonnes pratiques CSRD : des objectifs alignés sur la taxonomie chez Dassault Systèmes (2/3)</a></strong><br>
+  Novethic, 07/12/2026. <em>CSRD, VSME &amp; reporting durabilité.</em></li>
+<li><strong><a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52026DC0725" target="_blank" rel="noopener noreferrer">RAPPORT DE LA COMMISSION AU PARLEMENT EUROPÉEN, AU CONSEIL ET AU COMITÉ ÉCONOMIQUE ET SOCIAL EUROPÉEN Examen analytique de l’acquis de l’UE dans le domaine de la sécurité et de la santé au travail</a></strong><br>
+  EUR-Lex (Communication), 01/12/2026. <em>Réglementation &amp; conformité, Santé, sécurité &amp; prévention.</em></li>
+<li><strong><a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52026PC0639" target="_blank" rel="noopener noreferrer">Proposition de RÈGLEMENT DU CONSEIL établissant des exigences d’écoconception applicables aux dispositifs de chauffage des locaux, aux dispositifs de chauffage mixtes et aux dispositifs solaires et abrogeant le règlement (UE) nº 813/2013 de la Commission et la directive 92/42/CEE du Conseil</a></strong><br>
+  EUR-Lex (Proposition), 30/11/2026. <em>Réglementation &amp; conformité.</em></li>
+</ul>
+<h2 id="reglementation-europeenne">Réglementation européenne</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Type</th>
+<th>Acte (EUR-Lex)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01/12/2026</td>
+<td>Communication</td>
+<td><a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52026DC0725" target="_blank" rel="noopener noreferrer">RAPPORT DE LA COMMISSION AU PARLEMENT EUROPÉEN, AU CONSEIL ET AU COMITÉ ÉCONOMIQUE ET SOCIAL EUROPÉEN Examen analytique de l’acquis de l’UE dans le domaine de l</a></td>
+</tr>
+<tr>
+<td>30/11/2026</td>
+<td>Proposition</td>
+<td><a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52026PC0639" target="_blank" rel="noopener noreferrer">Proposition de RÈGLEMENT DU CONSEIL établissant des exigences d’écoconception applicables aux dispositifs de chauffage des locaux, aux dispositifs de chauffage </a></td>
+</tr>
+<tr>
+<td>30/11/2026</td>
+<td>Document de travail</td>
+<td><a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52026SC0350" target="_blank" rel="noopener noreferrer">DOCUMENT DE TRAVAIL DES SERVICES DE LA COMMISSION RÉSUMÉ DU RAPPORT D'ANALYSE D'IMPACT accompagnant les documents: Proposition de RÈGLEMENT DU CONSEIL établissa</a></td>
+</tr>
+<tr>
+<td>30/11/2026</td>
+<td>Document de travail</td>
+<td><a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52026SC0556" target="_blank" rel="noopener noreferrer">DOCUMENT DE TRAVAIL DES SERVICES DE LA COMMISSION RÉSUMÉ DU RAPPORT D'ANALYSE D'IMPACT […] accompagnant les documents RÈGLEMENT DE LA COMMISSION établissant des</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="presse-et-tendances">Presse et tendances</h2>
+<h3 id="sante-securite-prevention-20">Santé, sécurité &amp; prévention (20)</h3>
+<ul>
+<li><a href="https://www.franceinfo.fr/sante/cancer/les-deputes-adoptent-a-l-unanimite-une-resolution-pour-faciliter-la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle_8312577.html" target="_blank" rel="noopener noreferrer">Les députés adoptent à l'unanimité une résolution pour faciliter la reconnaissance du cancer du sein comme maladie professionnelle</a>, France Info (recherche d'actualité), 03/12/2026<blockquote>
+<p>L'Assemblée invite le gouvernement à inscrire par décret le cancer du sein dans un ou plusieurs tableaux de maladies professionnelles, ce qui faciliterait l'indemnisation des femmes malades.</p>
+</blockquote>
+</li>
+<li><a href="https://www.sudouest.fr/sante/cancer/cancer-du-sein/cancer-du-sein-l-assemblee-nationale-unanime-pour-faciliter-sa-reconnaissance-comme-maladie-professionnelle-31766927.php" target="_blank" rel="noopener noreferrer">Cancer du sein : l’Assemblée nationale unanime pour faciliter sa reconnaissance comme maladie professionnelle</a>, Sud Ouest (recherche d'actualité), 03/12/2026<blockquote>
+<p>La résolution invite le gouvernement à inscrire par décret le cancer du sein dans un ou plusieurs tableaux de maladies professionnelles ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.corsematin.com/article/sante/3996091025178/cancer-du-sein-les-deputes-votent-a-l-unanimite-pour-sa-reconnaissance-comme-maladie-professionnelle" target="_blank" rel="noopener noreferrer">Cancer du sein : les députés votent à l’unanimité pour sa reconnaissance comme maladie professionnelle</a>, Corse Matin (recherche d'actualité), 03/12/2026<blockquote>
+<p>L’Assemblée nationale a adopté ce jeudi 3 décembre une résolution demandant l’inscription du cancer du sein au tableau des maladies professionnelles. Le ministre du Travail, Jean-Pierre Farandou, s’es ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.actu-environnement.com/ae/news/risques-industriels-installations-classees-deregulation-democratie-48871.php4" target="_blank" rel="noopener noreferrer">Les questions de risques industriels et de santé au travail doivent revenir au coeur du débat démocratique</a>, Actu-Environnement (risques) (presse spécialisée), 01/12/2026<blockquote>
+<p>Judith Rainhorn analyse la politique actuelle d'encadrement et de contrôle des installations classées et de la sécurité au travail à la lumière de l'histoire des deux siècles précédents. Elle appelle à remettre ces questions au centre du débat politique.</p>
+</blockquote>
+</li>
+<li><a href="https://www.lemonde.fr/vie-au-travail/article/2026/11/30/pour-prevenir-efficacement-les-troubles-psychologiques-et-le-stress-au-travail-mieux-vaut-s-interesser-au-travail-reel_6816640_6768900.html" target="_blank" rel="noopener noreferrer">Pour prévenir efficacement les troubles psychologiques et le stress au travail, mieux vaut s’intéresser au travail réel</a>, Le Monde (recherche d'actualité), 30/11/2026<blockquote>
+<p>CHRONIQUE. La part des entreprises françaises intégrant les risques psychosociaux dans leur évaluation des risques a augmenté, mais la part de celles qui ont pris des mesures concrètes pour les réduir ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.journaldunet.com/management/direction-generale/1559893-votre-document-unique-a-peut-etre-deja-expire-sans-que-vous-le-sachiez/" target="_blank" rel="noopener noreferrer">Votre document unique a peut-être déjà expiré, sans que vous le sachiez!</a>, Journal du Net (recherche d'actualité), 07/12/2026<blockquote>
+<p>Date de création, date de mise à jour : devant l'inspecteur ou le juge, la date du document unique peut protéger le dirigeant de TPE-PME… ou le faire condamner. Trois affaires le montrent.</p>
+</blockquote>
+</li>
+<li><a href="https://www.lefigaro.fr/flash-actu/la-justice-a-tranche-meme-non-signe-un-cdd-est-bien-un-cdd-20261207" target="_blank" rel="noopener noreferrer">La justice a tranché : même non signé, un CDD est bien un CDD</a>, Le Figaro (recherche d'actualité), 07/12/2026<blockquote>
+<p>Tombé d’un échafaudage deux semaines après son embauche, un salarié avait obtenu la reconnaissance de la faute inexcusable de son employeur. Ce dernier faisait valoir que son contrat de travail ne com ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.laliberte.ch/articles/monde/france-vers-une-reconnaissance-du-cancer-du-sein-lie-au-travail-1500616" target="_blank" rel="noopener noreferrer">Santé. France: vers une reconnaissance du cancer du sein lié au travail</a>, La Liberté (recherche d'actualité), 06/12/2026<blockquote>
+<p>Les députés français ont adopté jeudi à l’unanimité une résolution visant à faciliter la reconnaissance du cancer du sein comme maladie professionnelle. L’association Roseup, qui accompagne les femmes ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.msn.com/fr-fr/actualite/other/la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle-encourag%C3%A9e-par-l-assembl%C3%A9e-ce-que-%C3%A7a-pourrait-changer/ar-AA2iOesz" target="_blank" rel="noopener noreferrer">La reconnaissance du cancer du sein comme maladie professionnelle encouragée par l’Assemblée : ce que ça pourrait changer</a>, L'Obs via MSN (recherche d'actualité), 04/12/2026<blockquote>
+<p>Portée par l’élue Danielle Simonnet, l’Assemblée a voté à l’unanimité en faveur d’une résolution invitant le gouvernement à reconnaître le cancer du sein comme maladie professionnelle. La balle est dé ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.parismatch.com/gouvernement-doit-agir-deputes-unanimes-pour-faciliter-reconnaissance-cancer-sein-comme-maladie-professionnelle-2zaW77awu4EOwFpeaTmdkE" target="_blank" rel="noopener noreferrer">« Le gouvernement doit agir » : les députés unanimes pour faciliter la reconnaissance du cancer du sein comme maladie professionnelle</a>, Paris Match (recherche d'actualité), 04/12/2026<blockquote>
+<p>L’Assemblée nationale a voté à l’unanimité, ce jeudi, une résolution appelant le gouvernement à faciliter la reconnaissance de l’origine professionnelle du cancer du sein. Le texte étant non contraign ...</p>
+</blockquote>
+</li>
+<li><a href="https://fr.style.yahoo.com/cancer-sein-conditions-travail-pourraient-120010960.html" target="_blank" rel="noopener noreferrer">Cancer du sein : ces conditions de travail qui pourraient augmenter le risque de développer la maladie</a>, Yahoo Life France (recherche d'actualité), 03/12/2026<blockquote>
+<p>Si l’âge, les antécédents familiaux et les habitudes de vie sont régulièrement évoqués dans la prévention du cancer du sein, les facteurs de risque professionnels restent encore peu médiatisés. Alors ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.nouvelobs.com/politique/20261203.OBS128771/la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle-facilitee-par-l-assemblee-ce-que-ca-va-changer.html" target="_blank" rel="noopener noreferrer">La reconnaissance du cancer du sein comme maladie professionnelle facilitée par l’Assemblée : ce que ça pourrait changer</a>, L'Obs (recherche d'actualité), 03/12/2026<blockquote>
+<p>L’Assemblée nationale a voté à l’unanimité ce jeudi en faveur d’une résolution invitant le gouvernement à reconnaître le cancer du sein comme maladie professionnelle.</p>
+</blockquote>
+</li>
+<li><a href="https://www.leparisien.fr/societe/sante/cancer-du-sein-lassemblee-unanime-pour-faciliter-sa-reconnaissance-comme-maladie-professionnelle-03-12-2026-E4POXNQZPJHEHAYBJKYJKKOT6U.php" target="_blank" rel="noopener noreferrer">Cancer du sein : l’Assemblée unanime pour faciliter sa reconnaissance comme maladie professionnelle</a>, Le Parisien (recherche d'actualité), 03/12/2026<blockquote>
+<p>L’Assemblée nationale a voté ce jeudi à l’unanimité une résolution appelant à faciliter la reconnaissance du cancer du sein comme maladie pr ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.linternaute.com/sante/maladies/11317967-cancer-du-sein-maladie-professionnelle/" target="_blank" rel="noopener noreferrer">Le cancer du sein vient d'être reconnu comme maladie professionnelle : qu'est-ce que ça va changer pour les patientes ?</a>, Linternaute.com (recherche d'actualité), 03/12/2026<blockquote>
+<p>Les députés ont voté pour la reconnaissance de l'origine professionnelle du cancer du sein. Une avancée qui pourrait apporter de nouveaux droits aux femmes concernées.</p>
+</blockquote>
+</li>
+<li><a href="https://www.lanouvellerepublique.fr/a-la-une/la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle-soutenue-par-l-assemblee-nationale-1796298901" target="_blank" rel="noopener noreferrer">La reconnaissance du cancer du sein comme maladie professionnelle soutenue par l’Assemblée nationale</a>, La Nouvelle République (recherche d'actualité), 03/12/2026<blockquote>
+<p>L’Assemblée nationale a appelé, jeudi 3 décembre, à l’unanimité, le gouvernement à faciliter la reconnaissance de l’origine professionnelle du cancer du sein, lors d’un débat empreint d’émotion, ouvra ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.letelegramme.fr/sante/cancer-du-sein-reconnu-maladie-professionnelle-les-deputes-votent-a-lunanimite-pour-faciliter-la-demarche-7171664.php" target="_blank" rel="noopener noreferrer">Cancer du sein reconnu maladie professionnelle : les députés votent à l’unanimité pour faciliter la démarche</a>, Le Télégramme (recherche d'actualité), 03/12/2026<blockquote>
+<p>L’Assemblée nationale a voté à l’unanimité pour faciliter la reconnaissance du cancer du sein comme maladie professionnelle. Une avancée pour les femmes exposées à des risques au travail, bien que la ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.lalibre.be/dernieres-depeches/2026/12/03/la-prevention-des-risques-psychosociaux-insuffisante-dans-70-des-entreprises-AAKL7BLHKZDFXAQCXLAXY6K7JA/" target="_blank" rel="noopener noreferrer">La prévention des risques psychosociaux insuffisante dans 70% des entreprises</a>, La Libre (recherche d'actualité), 03/12/2026<blockquote>
+<p>Plus de sept entreprises sur dix ne disposent pas d'une analyse des risques psychosociaux pour leur personnel, ou à tout le moins d'une ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.franceinfo.fr/sante/ce-serait-incroyable-que-le-cancer-du-sein-soit-reconnu-comme-maladie-professionnelle-salue-sophie-lainault-premiere-femme-a-avoir-obtenu-cette-reconnaissance_8312292.html" target="_blank" rel="noopener noreferrer">"Ce serait incroyable" que le cancer du sein soit reconnu comme maladie professionnelle, salue Sophie Lainault, première femme à avoir obtenu cette reconnaissance</a>, France Info (recherche d'actualité), 03/12/2026<blockquote>
+<p>L'ancienne hôtesse de l’air espère beaucoup de la niche parlementaire du groupe écologiste. Le parti défend, dans l'hémicycle, une résolution visant à reconnaître le cancer du sein comme maladie profe ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.sudouest.fr/sante/cancer/cancer-du-sein/cancer-du-sein-on-leur-doit-reparation-la-bataille-pour-sa-reconnaissance-en-maladie-professionnelle-passe-par-le-lot-et-garonne-31738751.php" target="_blank" rel="noopener noreferrer">Cancer du sein : « On leur doit réparation », la bataille pour sa reconnaissance en maladie professionnelle passe par le Lot-et-Garonne</a>, Sud Ouest (recherche d'actualité), 01/12/2026<blockquote>
+<p>La députée Danielle Simonnet était à Fumel, lundi 30 novembre, pour rencontrer des ex-salariées des Parquets Marty et de la briqueterie. Jeudi, elle défendra sa proposition de résolution à l’Assemblée ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.sudinfo.be/id1233990/article/2026-12-01/la-prevention-des-risques-psychosociaux-pourquoi-cela-concerne-tout-le-monde" target="_blank" rel="noopener noreferrer">La prévention des risques psychosociaux, pourquoi cela concerne tout le monde ?</a>, Sudinfo.be (recherche d'actualité), 01/12/2026<blockquote>
+<p>Jeudi dernier, AKT CCI Wallonie picarde invitait Jessica Ramu, psychologue du travail et consultante RH de Satelliteam, à présenter les enjeux humains, organisationnels et stratégiques d’une démarche ...</p>
+</blockquote>
+</li>
+</ul>
+<h3 id="reglementation-conformite-3">Réglementation &amp; conformité (3)</h3>
+<ul>
+<li><a href="https://www.linfodurable.fr/entreprises/devoir-de-vigilance-mise-en-demeure-du-groupe-roullier-59923" target="_blank" rel="noopener noreferrer">Devoir de vigilance : mise en demeure du groupe Roullier pour ses activités en Tunisie</a>, L'Info Durable (presse), 03/12/2026<blockquote>
+<p>Trois associations ont mis en demeure le groupe agro-industriel français Roullier pour ses manquements face aux risques environnementaux et sanitaires liés à ses activités dans la région de Gabès, dans le sud-est de la Tunisie, ouvrant la voie à une possible action en justice à…</p>
+</blockquote>
+</li>
+<li><a href="https://www.msn.com/fr-fr/news/other/en-tunisie-l-entreprise-française-d-engrais-rouillier-pointée-du-doigt-pour-ses-activités-polluantes/ar-AA2j2Szf" target="_blank" rel="noopener noreferrer">En Tunisie, l’entreprise française d’engrais Rouillier pointée du doigt pour ses activités polluantes</a>, L'Humanité via MSN (recherche d'actualité), 07/12/2026<blockquote>
+<p>L’entreprise de production d’engrais phosphatés, détenue par l’une des grandes fortunes françaises, a été mise en demeure le 3 décembre par trois associations qui lui reprochent de ne pas respecter se ...</p>
+</blockquote>
+</li>
+<li><a href="https://www.lyonmag.com/article/155214/villeurbanne-le-restaurant-burger-addict-ferme-un-mois-pour-travail-dissimule-et-emploi-illegal" target="_blank" rel="noopener noreferrer">Villeurbanne : le restaurant Burger Addict fermé un mois pour travail dissimulé et emploi illégal</a>, Lyon Mag (recherche d'actualité), 01/12/2026<blockquote>
+<p>Un arrêté du 27 novembre impose un mois de fermeture à Burger Addict, route de Genas à Villeurbanne, après deux contrôles pour travail illégal.</p>
+</blockquote>
+</li>
+</ul>
+<h3 id="csrd-vsme-reporting-durabilite-1">CSRD, VSME &amp; reporting durabilité (1)</h3>
+<ul>
+<li><a href="https://www.novethic.fr/economie-et-social/transformation-de-leconomie/bonnes-pratiques-csrd-des-objectifs-alignes-sur-la-taxonomie-chez-dassault-systemes-2-3" target="_blank" rel="noopener noreferrer">Bonnes pratiques CSRD : des objectifs alignés sur la taxonomie chez Dassault Systèmes (2/3)</a>, Novethic (presse), 07/12/2026<blockquote>
+<p>Chez Dassault Systèmes, la transition repose sur deux jambes. La première, assez classique, s’appuie sur la réduction de l’empreinte carbone du groupe sur ses trois scopes, avec des objectifs à court-terme validés par l’initiative Science based targets (SBTi). Le géant des…</p>
+</blockquote>
+</li>
+</ul>
+<h3 id="normes-certifications-labels-1">Normes, certifications &amp; labels (1)</h3>
+<ul>
+<li><a href="https://www.lemondedudroit.fr/deals/93096-cms-francis-lefebvre-conseil-tennaxia-acquisition-societe-traace-greentech-specialisee-gestion-empreinte-carbone.html?acm=_2037" target="_blank" rel="noopener noreferrer">Offre tardive de l'assureur : quand débute le doublement des intérêts ?</a>, Le Monde du Droit (recherche d'actualité), 01/12/2026<blockquote>
+<p>CMS Francis Lefebvre a conseillé Tennaxia, leader des solutions logicielles de pilotage de la performance HSE et ESG, et ses associés, dans le cadre de l’acquisition de la greentech Traace. Il s’agit ...</p>
+</blockquote>
+</li>
+</ul>
+<p><strong>Concurrents cités dans la presse :</strong> Tennaxia (1)</p>
+<h2 id="concurrents">Concurrents</h2>
+<h3 id="annonces-legales-bodacc">Annonces légales (BODACC)</h3>
+<p><em>Aucune annonce légale sur la période.</em></p>
+<h3 id="changements-sur-leurs-sites">Changements sur leurs sites</h3>
+<p><strong>EcoVadis</strong> (https://ecovadis.com), <strong>mention de prix modifiée</strong>
+<em>Détecté le 30/11/2026 : 184 ligne(s) ajoutée(s), 114 retirée(s).</em>
+- ➕ Nederlands (NL)
+- ➕ English (EN)
+- ➕ Français (FR)
+- ➕ Deutsch (DE)
+- ➕ Italiano (IT)
+- ➕ 日本語 (JA)
+- ➕ Português (PT-BR)
+- ➕ Español (ES)
+- ➖ Procurement and Resilience
+- ➖ Direct Worker Engagement
+- ➖ Risk Management Overview
+- ➖ Risk Mapping and Disclosure
+- ➖ Supplier Questionnaires</p>
+<p><strong>Sweep</strong> (https://www.sweep.net)
+<em>Détecté le 06/12/2026 : 1 ligne(s) ajoutée(s), 0 retirée(s).</em>
+- ➕ EPR</p>
+<p><strong>BlueKanGo</strong> (https://www.bluekango.com)
+<em>Détecté le 06/12/2026 : 10 ligne(s) ajoutée(s), 3 retirée(s).</em>
+- ➕ Webinaire le 15/12/26 - Audits terrain : 6 conseils pour les optimiser
+- ➕ S'inscrire au webinaire
+- ➕ Fermer la bannière
+- ➕ Webinaire
+- ➕ 15 décembre 2026
+- ➕ 11h00
+- ➕ Audits terrain : 6 conseils pour les optimiser
+- ➕ Thibaut GILLES
+- ➖ Évènements
+- ➖ BlueKanGo participe à l'European Cyber Week 2026 à Rennes
+- ➖ Publié le 10 novembre 2026</p>
+<p><strong>Utopies</strong> (https://utopies.com)
+<em>Détecté le 06/12/2026 : 3 ligne(s) ajoutée(s), 4 retirée(s).</em>
+- ➕ Cristal Union
+- ➕ Révéler la valeur créée par un modèle agroalimentaire coopératif
+- ➕ #Empreinte socio-économique
+- ➖ La transition énergétique à l’échelle des territoires
+- ➖ #Économies locales durables
+- ➖ #Ancrage local
+- ➖ #Énergie &amp; Ressources</p>
+<p><strong>EcoVadis</strong> (https://ecovadis.com)
+<em>Détecté le 06/12/2026 : 7 ligne(s) ajoutée(s), 4 retirée(s).</em>
+- ➕ 中文 (CN)
+- ➕ Sustain Conference 2027
+- ➕ Contact us
+- ➕ suppliers screened
+- ➕ 120+
+- ➕ COMPANY
+- ➕ About us
+- ➖ Sustain Conference 2026
+- ➖ Suppliers screened
+- ➖ 120K
+- ➖ 120K+</p>
+<p><strong>Goodwill Management</strong> (https://goodwill-management.com)
+<em>Détecté le 06/12/2026 : 5 ligne(s) ajoutée(s), 0 retirée(s).</em>
+- ➕ Bureaux
+- ➕ À propos
+- ➕ Paris
+- ➕ Lyon
+- ➕ Nantes</p>
+<p><strong>Sweep</strong> (https://www.sweep.net)
+<em>Détecté le 30/11/2026 : 3 ligne(s) ajoutée(s), 3 retirée(s).</em>
+- ➕ What is a Digital Product Passport (DPP)?
+- ➕ EPR fees and packaging design: Turning material data into cost decisions
+- ➕ EPR CoPilot
+- ➖ 4 steps to calculate your Scope 3 emissions
+- ➖ Product carbon footprints at scale: A practical guide for manufacturers
+- ➖ PCF vs LCA: Which assessment does your business need?</p>
+<p><strong>BlueKanGo</strong> (https://www.bluekango.com)
+<em>Détecté le 30/11/2026 : 7 ligne(s) ajoutée(s), 14 retirée(s).</em>
+- ➕ Évènements
+- ➕ BlueKanGo participe à l'European Cyber Week 2026 à Rennes
+- ➕ Publié le 10 novembre 2026
+- ➕ Guides et infographies
+- ➕ Guide DUERP - Faire de votre DUERP un pilier de votre gestion des risques globale
+- ➕ Replays webinaires
+- ➕ DUERP 2026 : Comment concilier évolution réglementaire et efficacité opérationnelle ?
+- ➖ Webinaire le 26/11/26 - DUERP 2026 : Comment concilier évolution réglementaire et efficacité opérationnelle ?
+- ➖ S'inscrire au webinaire
+- ➖ Fermer la bannière
+- ➖ Webinaire
+- ➖ 24 novembre 2026</p>
+<p><strong>Preventeo</strong> (https://www.preventeo.com)
+<em>Détecté le 30/11/2026 : 5 ligne(s) ajoutée(s), 4 retirée(s).</em>
+- ➕ Rapport RSE PREVENTEO
+- ➕ À travers ce rapport, PREVENTEO partage ses engagements, ses actions et ses perspectives en matière de responsabilité sociétale, dans [...]
+- ➕ Nouveau Bilan Carbone PREVENTEO
+- ➕ Mesurer notre empreinte carbone, mieux comprendre notre impact environnemental et identifier nos leviers de réduction : une étape essentielle [...]
+- ➕ RAPPORT RSE
+- ➖ Bilan Carbone PREVENTEO
+- ➖ Dans un contexte où la réduction des émissions de gaz à effet de serre (GES) devient un enjeu [...]
+- ➖ Découvrez notre nouvelle Charte Ethique
+- ➖ PREVENTEO présente sa nouvelle charte éthique, un document qui formalise les valeurs et comportements que nous souhaitons promouvoir : [...]</p>
+<p><strong>ZEI</strong> (https://zei-world.com)
+<em>Détecté le 30/11/2026 : 1 ligne(s) ajoutée(s), 1 retirée(s).</em>
+- ➕ sur 45 avis clients
+- ➖ sur 39 avis clients</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Concurrent</th>
+<th>Page suivie</th>
+<th>Suivie depuis</th>
+<th>Versions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agence Déclic</td>
+<td>https://www.agence-declic.fr</td>
+<td>13/10/2026</td>
+<td>2</td>
+</tr>
+<tr>
+<td>BlueKanGo</td>
+<td>https://www.bluekango.com</td>
+<td>12/10/2026</td>
+<td>6</td>
+</tr>
+<tr>
+<td>EcoVadis</td>
+<td>https://ecovadis.com</td>
+<td>12/10/2026</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Goodwill Management</td>
+<td>https://goodwill-management.com</td>
+<td>13/10/2026</td>
+<td>4</td>
+</tr>
+<tr>
+<td>ORKI</td>
+<td>https://orki.green</td>
+<td>13/10/2026</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Preventeo</td>
+<td>https://www.preventeo.com</td>
+<td>12/10/2026</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Qualios</td>
+<td>https://www.qualios.com</td>
+<td>12/10/2026</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Red-on-line</td>
+<td>https://www.red-on-line.com</td>
+<td>12/10/2026</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Sweep</td>
+<td>https://www.sweep.net</td>
+<td>12/10/2026</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Utopies</td>
+<td>https://utopies.com</td>
+<td>13/10/2026</td>
+<td>6</td>
+</tr>
+<tr>
+<td>ZEI</td>
+<td>https://zei-world.com</td>
+<td>13/10/2026</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="marche">Marché</h2>
+<h3 id="entreprises-du-regime-general-par-taille-2024">Entreprises du régime général par taille (2024)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tranche d'effectif</th>
+<th>Entreprises</th>
+<th>Salariés</th>
+<th>Évol. vs 2023</th>
+<th>Cible</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Moins de 10</td>
+<td>2 070 273</td>
+<td>4 915 943</td>
+<td>+0,2 %</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>10-19</strong></td>
+<td>182 696</td>
+<td>2 440 785</td>
+<td>-0,2 %</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>20-49</strong></td>
+<td>117 047</td>
+<td>3 560 349</td>
+<td>+0,4 %</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>50-149</strong></td>
+<td>48 126</td>
+<td>3 853 242</td>
+<td>-0,0 %</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>150-199</strong></td>
+<td>5 358</td>
+<td>919 778</td>
+<td>+1,1 %</td>
+<td>✔</td>
+</tr>
+<tr>
+<td><strong>200-499</strong></td>
+<td>7 954</td>
+<td>2 339 622</td>
+<td>+0,2 %</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>500 et plus</td>
+<td>2 463</td>
+<td>2 769 849</td>
+<td>+2,8 %</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Entreprises dans les tranches ciblées : 361 181</strong></p>
+<p><em>Marché adressable en € : renseigner <code>market.annual_price_by_size_order</code> dans <code>config.yaml</code>.</em></p>
+<h3 id="entreprises-ciblees-par-secteur-croisees-avec-la-sinistralite-2024">Entreprises ciblées par secteur, croisées avec la sinistralité (2024)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Secteur (NAF)</th>
+<th>Entreprises ciblées</th>
+<th>Indice de fréquence AT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Commerce ; réparation d'automobiles et de motocycles (G)</td>
+<td>63 506</td>
+<td>26,4</td>
+</tr>
+<tr>
+<td>Santé humaine et action sociale (Q)</td>
+<td>39 390</td>
+<td>42,5</td>
+</tr>
+<tr>
+<td>Industrie manufacturière (C)</td>
+<td>39 259</td>
+<td>24,5</td>
+</tr>
+<tr>
+<td>Construction (F)</td>
+<td>36 559</td>
+<td>41,2</td>
+</tr>
+<tr>
+<td>Hébergement et restauration (I)</td>
+<td>30 854</td>
+<td>27,2</td>
+</tr>
+<tr>
+<td>Activités de services administratifs et de soutien (N)</td>
+<td>30 050</td>
+<td>33,9</td>
+</tr>
+<tr>
+<td>Activités spécialisées, scientifiques et techniques (M)</td>
+<td>29 825</td>
+<td>5,8</td>
+</tr>
+<tr>
+<td>Transports et entreposage (H)</td>
+<td>18 888</td>
+<td>46,7</td>
+</tr>
+<tr>
+<td>Information et communication (J)</td>
+<td>13 474</td>
+<td>3,3</td>
+</tr>
+<tr>
+<td>Activités financières et d'assurance (K)</td>
+<td>10 994</td>
+<td>3,7</td>
+</tr>
+<tr>
+<td>Administration publique (O)</td>
+<td>10 176</td>
+<td>15,1</td>
+</tr>
+<tr>
+<td>Enseignement (P)</td>
+<td>8 976</td>
+<td>10,3</td>
+</tr>
+<tr>
+<td>Autres activités de services (S)</td>
+<td>7 883</td>
+<td>18,5</td>
+</tr>
+<tr>
+<td>Arts, spectacles et activités récréatives (R)</td>
+<td>5 193</td>
+<td>40,0</td>
+</tr>
+<tr>
+<td>Activités immobilières (L)</td>
+<td>4 297</td>
+<td>14,2</td>
+</tr>
+<tr>
+<td>Production et distribution d'eau ; assainissement, gestion des déchets et dépollution (E)</td>
+<td>3 954</td>
+<td>37,1</td>
+</tr>
+<tr>
+<td>Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné (D)</td>
+<td>769</td>
+<td>5,8</td>
+</tr>
+<tr>
+<td>Industries extractives (B)</td>
+<td>600</td>
+<td>27,8</td>
+</tr>
+<tr>
+<td>Agriculture, sylviculture et pêche (A)</td>
+<td>260</td>
+<td>27,0</td>
+</tr>
+<tr>
+<td>Activités extra-territoriales (U)</td>
+<td>154</td>
+<td>7,5</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="appels-doffres-publics-qhse-rse-boamp-2-sur-la-periode">Appels d'offres publics QHSE / RSE (BOAMP, 2 sur la période)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Objet</th>
+<th>Acheteur</th>
+<th>Nature</th>
+<th>Titulaire(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>06/12/2026</td>
+<td><a href="https://www.boamp.fr/pages/avis/?q=idweb:26-117634" target="_blank" rel="noopener noreferrer">Accord-cadre mono-attributaire à bons de commande relatif aux prestations de vérifications</a></td>
+<td>Service commande publique</td>
+<td>Avis de marché</td>
+<td>—</td>
+</tr>
+<tr>
+<td>02/12/2026</td>
+<td><a href="https://www.boamp.fr/pages/avis/?q=idweb:26-116111" target="_blank" rel="noopener noreferrer">Formation sécurité pour le personnel de la Métropole Rouen Normandie</a></td>
+<td>Metropole Rouen Normandie</td>
+<td>Avis de marché</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sinistralite-atmp">Sinistralité AT/MP</h2>
+<p><strong>France entière (2024) :</strong> 549 614 accidents du travail, indice de fréquence 26,4 pour 1 000 salariés ; 50 598 maladies professionnelles (+6,7 % vs 2023).</p>
+<p>Secteurs les plus exposés (indice de fréquence AT, 2024) :</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Secteur (NAF)</th>
+<th>Indice de fréquence AT</th>
+<th>Évol. vs 2023</th>
+<th>AT</th>
+<th>MP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Transports et entreposage (H)</td>
+<td>46,7</td>
+<td>-0,8</td>
+<td>57 848</td>
+<td>2 679</td>
+</tr>
+<tr>
+<td>Santé humaine et action sociale (Q)</td>
+<td>42,5</td>
+<td>+1,0</td>
+<td>96 811</td>
+<td>6 260</td>
+</tr>
+<tr>
+<td>Construction (F)</td>
+<td>41,2</td>
+<td>-1,7</td>
+<td>68 430</td>
+<td>7 022</td>
+</tr>
+<tr>
+<td>Arts, spectacles et activités récréatives (R)</td>
+<td>40,0</td>
+<td>-1,1</td>
+<td>12 506</td>
+<td>220</td>
+</tr>
+<tr>
+<td>Production et distribution d'eau ; assainissement, gestion des déchets et dépollution (E)</td>
+<td>37,1</td>
+<td>+0,4</td>
+<td>6 595</td>
+<td>446</td>
+</tr>
+<tr>
+<td>Activités de services administratifs et de soutien (N)</td>
+<td>33,9</td>
+<td>-2,5</td>
+<td>67 726</td>
+<td>3 958</td>
+</tr>
+<tr>
+<td>Industries extractives (B)</td>
+<td>27,8</td>
+<td>+1,0</td>
+<td>563</td>
+<td>75</td>
+</tr>
+<tr>
+<td>Hébergement et restauration (I)</td>
+<td>27,2</td>
+<td>-0,2</td>
+<td>34 725</td>
+<td>2 405</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sources-et-methode">Sources et méthode</h2>
+<p>Dernière collecte : 07/12/2026.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Volet</th>
+<th>Source</th>
+<th>État</th>
+<th>Détail</th>
+<th>Relevé le</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Presse</td>
+<td>Novethic</td>
+<td>✅</td>
+<td>lus 10, retenus 1, nouveaux 1</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>L'Info Durable</td>
+<td>✅</td>
+<td>lus 20, retenus 1, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Actu-Environnement</td>
+<td>✅</td>
+<td>lus 7, retenus 0, nouveaux 0</td>
+<td>13/10/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Qualiblog</td>
+<td>✅</td>
+<td>lus 10, retenus 0, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>L'Usine Nouvelle</td>
+<td>❌</td>
+<td>interdit par robots.txt : suivi manuel</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Maddyness</td>
+<td>✅</td>
+<td>lus 10, retenus 0, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>FrenchWeb</td>
+<td>✅</td>
+<td>lus 30, retenus 0, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>CNIL</td>
+<td>✅</td>
+<td>lus 10, retenus 0, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>ANACT</td>
+<td>✅</td>
+<td>lus 60, retenus 3, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Actu-Environnement (risques)</td>
+<td>✅</td>
+<td>lus 20, retenus 2, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Actu-Environnement (déchets)</td>
+<td>✅</td>
+<td>lus 20, retenus 2, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Actu-Environnement (énergie)</td>
+<td>✅</td>
+<td>lus 20, retenus 0, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Blog BlueKanGo</td>
+<td>✅</td>
+<td>lus 12, retenus 3, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Blog Preventeo</td>
+<td>✅</td>
+<td>lus 10, retenus 2, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Bing News (recherches)</td>
+<td>✅</td>
+<td>requêtes 42, lus 200, retenus 38, nouveaux 6, échecs 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Blog Utopies</td>
+<td>✅</td>
+<td>lus 0, retenus 0, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Presse</td>
+<td>Blog Agence Déclic</td>
+<td>✅</td>
+<td>lus 10, retenus 2, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Red-on-line (https://www.red-on-line.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Preventeo (https://www.preventeo.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Tennaxia (https://www.tennaxia.com)</td>
+<td>❌</td>
+<td>accès refusé aux robots (403) : suivi manuel</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BlueKanGo (https://www.bluekango.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Ennov (https://www.ennov.com)</td>
+<td>❌</td>
+<td>accès refusé aux robots (403) : suivi manuel</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Qualios (https://www.qualios.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Greenly (https://www.greenly.earth)</td>
+<td>❌</td>
+<td>accès refusé aux robots (403) : suivi manuel</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Sweep (https://www.sweep.net)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>EcoVadis (https://ecovadis.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Red-on-line</td>
+<td>✅</td>
+<td>annonces 2, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Preventeo</td>
+<td>✅</td>
+<td>annonces 3, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Tennaxia</td>
+<td>✅</td>
+<td>annonces 0, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC BlueKanGo</td>
+<td>✅</td>
+<td>annonces 1, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Ennov</td>
+<td>✅</td>
+<td>annonces 3, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Qualios</td>
+<td>✅</td>
+<td>annonces 2, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Qontinua</td>
+<td>✅</td>
+<td>annonces 0, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Sweep</td>
+<td>✅</td>
+<td>annonces 0, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC EcoVadis</td>
+<td>✅</td>
+<td>annonces 4, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>ZEI (https://zei-world.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>ORKI (https://orki.green)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Goodwill Management (https://goodwill-management.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Utopies (https://utopies.com)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>Agence Déclic (https://www.agence-declic.fr)</td>
+<td>✅</td>
+<td>inchangée</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC ZEI</td>
+<td>✅</td>
+<td>annonces 2, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC ORKI</td>
+<td>✅</td>
+<td>annonces 1, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Goodwill Management</td>
+<td>✅</td>
+<td>annonces 1, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Ecolearn</td>
+<td>✅</td>
+<td>annonces 2, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Utopies</td>
+<td>✅</td>
+<td>annonces 0, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Concurrents</td>
+<td>BODACC Agence Déclic</td>
+<td>✅</td>
+<td>annonces 1, nouvelles 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Marché</td>
+<td>Assurance Maladie (taille du marché)</td>
+<td>❌</td>
+<td>HTTPError: 404 Client Error: Not Found for url: https://data.ameli.fr/api/explore/v2.1/catalog/datasets/entreprises-et-salaries-par-taille-d-entreprise-et-secteur-d-activite-naf-1-et-naf-5/records?sel</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Marché</td>
+<td>BOAMP (appels d'offres)</td>
+<td>✅</td>
+<td>avis 93, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Marché</td>
+<td>France Travail (offres d'emploi)</td>
+<td>⏸</td>
+<td>non configuré (FT_CLIENT_ID / FT_CLIENT_SECRET absents)</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>AT/MP</td>
+<td>Assurance Maladie (sinistralité)</td>
+<td>❌</td>
+<td>HTTPError: 404 Client Error: Not Found for url: https://data.ameli.fr/api/explore/v2.1/catalog/datasets/sinistralite-par-secteur-d-activite-concerne-naf-1/records?select=annee&amp;order_by=annee+desc&amp;limi</td>
+<td>07/12/2026</td>
+</tr>
+<tr>
+<td>Réglementation</td>
+<td>EUR-Lex</td>
+<td>✅</td>
+<td>actes 18, nouveaux 0</td>
+<td>07/12/2026</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Presse</strong> : flux RSS spécialisés et recherches d'actualité Bing News, robots.txt respecté ; seuls le titre, le lien et un court extrait sont conservés (droit voisin de la presse).</li>
+<li><strong>Réglementation</strong> : actes et propositions publiés sur EUR-Lex (point d'accès SPARQL de l'Office des publications), filtrés par sujets et textes de référence.</li>
+<li><strong>Annonces légales</strong> : BODACC (DILA), par numéro SIREN des concurrents.</li>
+<li><strong>Classement</strong> : mots-clés par thème (<code>config.yaml</code>), sans IA générative ; un article est retenu s'il touche un thème « coeur » (ou cite un concurrent) et atteint un score minimal ; les articles en anglais et trop anciens sont écartés.</li>
+<li><strong>Concurrents</strong> : comparaison du texte visible des pages publiques entre deux collectes.</li>
+<li><strong>Marché &amp; AT/MP</strong> : open data Assurance Maladie (data.ameli.fr), régime général ; BOAMP (DILA) ; France Travail si configuré.</li>
+<li><strong>Limites</strong> : le régime général exclut le régime agricole (MSA), d'où le faible poids du secteur A ; la somme des secteurs peut différer légèrement du total national (secteurs non renseignés, secret statistique).</li>
+<li>Les chiffres sont des <strong>données brutes datées</strong> : leur interprétation relève de l'équipe.</li>
+</ul>
+  </main>
+</div>
+<footer><p>Généré automatiquement le 07/12/2026 à 21:34 à partir de données publiques datées. L'interprétation revient à l'équipe Reglo.</p></footer>
+</body>
+</html>
