@@ -1,40 +1,40 @@
 # Veille marché, semaine 50 de 2026
 
-Du 1 au 8 décembre 2026 : 28 articles retenus, 2 appels d'offres et 7 changements chez les concurrents.
+Du 3 au 10 décembre 2026 : 29 articles retenus, 5 appels d'offres et 8 changements chez les concurrents.
 
 ## À retenir
 
-- **[Offre tardive de l'assureur : quand débute le doublement des intérêts ?](https://www.lemondedudroit.fr/deals/93096-cms-francis-lefebvre-conseil-tennaxia-acquisition-societe-traace-greentech-specialisee-gestion-empreinte-carbone.html?acm=_2037)**  
-  Le Monde du Droit, 01/12/2026. _Normes, certifications & labels, Solutions & acteurs du marché, Contexte (RSE, ESG, numérique)._ Cite **Tennaxia**.
+- **[[Point de vue] Omnibus : en allégeant la vigilance, l’Union européenne confie le risque climatique au juge.](https://www.village-justice.com/articles/omnibus-allegeant-vigilance-union-europeenne-confie-risque-climatique-juge,60567.html)**  
+  Village de la Justice, 10/12/2026. _CSRD, VSME & reporting durabilité, Réglementation & conformité._
+- **[Réforme rente AT/MP : ce qui change pour les employeurs](https://culture-rh.com/reforme-rente-at-mp/)**  
+  Culture RH, 09/12/2026. _Santé, sécurité & prévention._
 - **[Les députés adoptent à l'unanimité une résolution pour faciliter la reconnaissance du cancer du sein comme maladie professionnelle](https://www.franceinfo.fr/sante/cancer/les-deputes-adoptent-a-l-unanimite-une-resolution-pour-faciliter-la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle_8312577.html)**  
   France Info, 03/12/2026. _Santé, sécurité & prévention, Réglementation & conformité._
 - **[Cancer du sein : l’Assemblée nationale unanime pour faciliter sa reconnaissance comme maladie professionnelle](https://www.sudouest.fr/sante/cancer/cancer-du-sein/cancer-du-sein-l-assemblee-nationale-unanime-pour-faciliter-sa-reconnaissance-comme-maladie-professionnelle-31766927.php)**  
   Sud Ouest, 03/12/2026. _Santé, sécurité & prévention, Réglementation & conformité._
-- **[Aéronautique : Figeac Aéro Maroc renforce sa démarche environnementale](https://www.lenouvelliste.ma/aeronautique-figeac-aero-maroc-renforce-sa-demarche-environnementale/)**  
-  lenouvelliste, 08/12/2026. _Normes, certifications & labels._
-- **[RAPPORT DE LA COMMISSION AU PARLEMENT EUROPÉEN, AU CONSEIL ET AU COMITÉ ÉCONOMIQUE ET SOCIAL EUROPÉEN Examen analytique de l’acquis de l’UE dans le domaine de la sécurité et de la santé au travail](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52026DC0725)**  
-  EUR-Lex (Communication), 01/12/2026. _Réglementation & conformité, Santé, sécurité & prévention._
 
 ## Réglementation européenne
 
-| Date | Type | Acte (EUR-Lex) |
-|---|---|---|
-| 01/12/2026 | Communication | [RAPPORT DE LA COMMISSION AU PARLEMENT EUROPÉEN, AU CONSEIL ET AU COMITÉ ÉCONOMIQUE ET SOCIAL EUROPÉEN Examen analytique de l’acquis de l’UE dans le domaine de l](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52026DC0725) |
+_Aucun nouvel acte ou proposition sur les sujets suivis pendant la période._
 
 ## Presse et tendances
 
 ### Santé, sécurité & prévention (20)
 
+- [Réforme rente AT/MP : ce qui change pour les employeurs](https://culture-rh.com/reforme-rente-at-mp/), Culture RH (recherche d'actualité), 09/12/2026
+  > Réforme rente AT/MP : depuis le 1er novembre 2026, la rente accident du travail devient duale. Faute inexcusable, DUERP : ce que les RH doivent anticiper.
 - [Les députés adoptent à l'unanimité une résolution pour faciliter la reconnaissance du cancer du sein comme maladie professionnelle](https://www.franceinfo.fr/sante/cancer/les-deputes-adoptent-a-l-unanimite-une-resolution-pour-faciliter-la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle_8312577.html), France Info (recherche d'actualité), 03/12/2026
   > L'Assemblée invite le gouvernement à inscrire par décret le cancer du sein dans un ou plusieurs tableaux de maladies professionnelles, ce qui faciliterait l'indemnisation des femmes malades.
 - [Cancer du sein : l’Assemblée nationale unanime pour faciliter sa reconnaissance comme maladie professionnelle](https://www.sudouest.fr/sante/cancer/cancer-du-sein/cancer-du-sein-l-assemblee-nationale-unanime-pour-faciliter-sa-reconnaissance-comme-maladie-professionnelle-31766927.php), Sud Ouest (recherche d'actualité), 03/12/2026
   > La résolution invite le gouvernement à inscrire par décret le cancer du sein dans un ou plusieurs tableaux de maladies professionnelles ...
+- [CDD non signé : l'employeur n'échappe pas à la présomption de faute inexcusable](https://www.lemondedudroit.fr/decryptages/379-actualite-juridique/106965-cdd-non-signe-l-employeur-n-echappe-pas-a-la-presomption-de-faute-inexcusable.html), Le Monde Du Droit (recherche d'actualité), 08/12/2026
+  > Fait une exacte application des articles L. 1242-12 et L. 4154-3 du code du travail, la cour d'appel qui retient qu'un employeur n'est pas fondé ...
 - [Cancer du sein : les députés votent à l’unanimité pour sa reconnaissance comme maladie professionnelle](https://www.corsematin.com/article/sante/3996091025178/cancer-du-sein-les-deputes-votent-a-l-unanimite-pour-sa-reconnaissance-comme-maladie-professionnelle), Corse Matin (recherche d'actualité), 03/12/2026
   > L’Assemblée nationale a adopté ce jeudi 3 décembre une résolution demandant l’inscription du cancer du sein au tableau des maladies professionnelles. Le ministre du Travail, Jean-Pierre Farandou, s’es ...
-- [Les questions de risques industriels et de santé au travail doivent revenir au coeur du débat démocratique](https://www.actu-environnement.com/ae/news/risques-industriels-installations-classees-deregulation-democratie-48871.php4), Actu-Environnement (risques) (presse spécialisée), 01/12/2026
-  > Judith Rainhorn analyse la politique actuelle d'encadrement et de contrôle des installations classées et de la sécurité au travail à la lumière de l'histoire des deux siècles précédents. Elle appelle à remettre ces questions au centre du débat politique.
 - [Votre document unique a peut-être déjà expiré, sans que vous le sachiez!](https://www.journaldunet.com/management/direction-generale/1559893-votre-document-unique-a-peut-etre-deja-expire-sans-que-vous-le-sachiez/), Journal du Net (recherche d'actualité), 07/12/2026
   > Date de création, date de mise à jour : devant l'inspecteur ou le juge, la date du document unique peut protéger le dirigeant de TPE-PME… ou le faire condamner. Trois affaires le montrent.
+- [Burn-out : la part de salariés à risque a presque doublé en quatre ans](https://refrance.fr/burn-out-la-part-de-salaries-a-risque-a-presque-double-en-quatre-ans/), refrance (recherche d'actualité), 08/12/2026
+  > Selon une étude publiée par Moodwork, entreprise spécialisée dans la prévention des risques psychosociaux, la proportion de salariés en risque de burn-out est ...
 - [Maladie professionnelle dans la fonction publique : l’autorité de la chose jugée ne fait pas obstacle à une nouvelle indemnisation](https://acteurspublics.fr/articles/maladie-professionnelle-dans-la-fonction-publique-lautorite-de-la-chose-jugee-ne-fait-pas-obstacle-a-une-nouvelle-indemnisation/), Acteurs publics (recherche d'actualité), 08/12/2026
   > La cour administrative d’appel de Versailles a reconnu le 26 novembre 2026 à une agente territoriale le droit d’obtenir réparation des préjudices personnels liés à une maladie professionnelle, après l ...
 - [La justice a tranché : même non signé, un CDD est bien un CDD](https://www.lefigaro.fr/flash-actu/la-justice-a-tranche-meme-non-signe-un-cdd-est-bien-un-cdd-20261207), Le Figaro (recherche d'actualité), 07/12/2026
@@ -61,35 +61,33 @@ Du 1 au 8 décembre 2026 : 28 articles retenus, 2 appels d'offres et 7 changemen
   > Plus de sept entreprises sur dix ne disposent pas d'une analyse des risques psychosociaux pour leur personnel, ou à tout le moins d'une ...
 - ["Ce serait incroyable" que le cancer du sein soit reconnu comme maladie professionnelle, salue Sophie Lainault, première femme à avoir obtenu cette reconnaissance](https://www.franceinfo.fr/sante/ce-serait-incroyable-que-le-cancer-du-sein-soit-reconnu-comme-maladie-professionnelle-salue-sophie-lainault-premiere-femme-a-avoir-obtenu-cette-reconnaissance_8312292.html), France Info (recherche d'actualité), 03/12/2026
   > L'ancienne hôtesse de l’air espère beaucoup de la niche parlementaire du groupe écologiste. Le parti défend, dans l'hémicycle, une résolution visant à reconnaître le cancer du sein comme maladie profe ...
-- [Cancer du sein : « On leur doit réparation », la bataille pour sa reconnaissance en maladie professionnelle passe par le Lot-et-Garonne](https://www.sudouest.fr/sante/cancer/cancer-du-sein/cancer-du-sein-on-leur-doit-reparation-la-bataille-pour-sa-reconnaissance-en-maladie-professionnelle-passe-par-le-lot-et-garonne-31738751.php), Sud Ouest (recherche d'actualité), 01/12/2026
-  > La députée Danielle Simonnet était à Fumel, lundi 30 novembre, pour rencontrer des ex-salariées des Parquets Marty et de la briqueterie. Jeudi, elle défendra sa proposition de résolution à l’Assemblée ...
-- [La prévention des risques psychosociaux, pourquoi cela concerne tout le monde ?](https://www.sudinfo.be/id1233990/article/2026-12-01/la-prevention-des-risques-psychosociaux-pourquoi-cela-concerne-tout-le-monde), Sudinfo.be (recherche d'actualité), 01/12/2026
-  > Jeudi dernier, AKT CCI Wallonie picarde invitait Jessica Ramu, psychologue du travail et consultante RH de Satelliteam, à présenter les enjeux humains, organisationnels et stratégiques d’une démarche ...
 
-### Réglementation & conformité (3)
+### Réglementation & conformité (5)
 
+- [AI ACT : les 30 notions que tout dirigeant doit maîtriser en 2027](https://www.frenchweb.fr/ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027/900000110?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article), FrenchWeb (presse), 10/12/2026
+  > AI FIRST · Richard Menneveux · 10/12/2026 L’intelligence artificielle entre dans une nouvelle phase de son développement en Europe. Après les expérimentations et les premiers déploiements à grande échelle, les entreprises doivent désormais être en mesure de qualifier les risques…
+- [Le décret autorisant la création des EPR2 à Penly est paru](https://www.actu-environnement.com/ae/news/decret-creation-epr2-penly-nucleaire-48908.php4), Actu-Environnement (risques) (presse spécialisée), 09/12/2026
+  > Ce mardi 8 décembre, alors qu'Emmanuel Macron annonçait la création de huit nouveaux réacteurs nucléaires de type « EPR2 », paraissait au Journal officiel le décret autorisant la création des deux EPR...
+- [Gabès : le groupe français Roullier sommé de respecter son devoir de vigilance](https://www.leconomistemaghrebin.com/2026/12/09/gabes-le-groupe-francais-roullier-somme-de-respecter-son-devoir-de-vigilance/), L'Économiste Maghrébin (recherche d'actualité), 09/12/2026
+  > Deux associations tunisiennes et une française auraient adressé à Roullier une mise en demeure, avant d'éventuelles poursuites judiciaires.
 - [Devoir de vigilance : mise en demeure du groupe Roullier pour ses activités en Tunisie](https://www.linfodurable.fr/entreprises/devoir-de-vigilance-mise-en-demeure-du-groupe-roullier-59923), L'Info Durable (presse), 03/12/2026
   > Trois associations ont mis en demeure le groupe agro-industriel français Roullier pour ses manquements face aux risques environnementaux et sanitaires liés à ses activités dans la région de Gabès, dans le sud-est de la Tunisie, ouvrant la voie à une possible action en justice à…
 - [En Tunisie, l’entreprise française d’engrais Rouillier pointée du doigt pour ses activités polluantes](https://www.msn.com/fr-fr/news/other/en-tunisie-l-entreprise-française-d-engrais-rouillier-pointée-du-doigt-pour-ses-activités-polluantes/ar-AA2j2Szf), L'Humanité via MSN (recherche d'actualité), 07/12/2026
   > L’entreprise de production d’engrais phosphatés, détenue par l’une des grandes fortunes françaises, a été mise en demeure le 3 décembre par trois associations qui lui reprochent de ne pas respecter se ...
-- [Villeurbanne : le restaurant Burger Addict fermé un mois pour travail dissimulé et emploi illégal](https://www.lyonmag.com/article/155214/villeurbanne-le-restaurant-burger-addict-ferme-un-mois-pour-travail-dissimule-et-emploi-illegal), Lyon Mag (recherche d'actualité), 01/12/2026
-  > Un arrêté du 27 novembre impose un mois de fermeture à Burger Addict, route de Genas à Villeurbanne, après deux contrôles pour travail illégal.
 
-### CSRD, VSME & reporting durabilité (2)
+### CSRD, VSME & reporting durabilité (3)
 
+- [[Point de vue] Omnibus : en allégeant la vigilance, l’Union européenne confie le risque climatique au juge.](https://www.village-justice.com/articles/omnibus-allegeant-vigilance-union-europeenne-confie-risque-climatique-juge,60567.html), Village de la Justice (recherche d'actualité), 10/12/2026
+  > La directive Omnibus, publiée au Journal officiel de l’Union le 26 février 2026, réduit fortement le champ de la CSRD et du devoir de vigilance européen, et supprime l’obligation d’adopter un plan de ...
 - [Bonnes pratiques CSRD : des objectifs alignés sur la taxonomie chez Dassault Systèmes (2/3)](https://www.novethic.fr/economie-et-social/transformation-de-leconomie/bonnes-pratiques-csrd-des-objectifs-alignes-sur-la-taxonomie-chez-dassault-systemes-2-3), Novethic (presse), 07/12/2026
   > Chez Dassault Systèmes, la transition repose sur deux jambes. La première, assez classique, s’appuie sur la réduction de l’empreinte carbone du groupe sur ses trois scopes, avec des objectifs à court-terme validés par l’initiative Science based targets (SBTi). Le géant des…
 - [Phosphates en Tunisie. Le groupe Roullier mis en demeure par trois associations pour non-respect de son « devoir de vigilance »](https://www.ouest-france.fr/environnement/phosphates-en-tunisie-le-groupe-roullier-mis-en-demeure-par-trois-associations-pour-non-respect-de-son-devoir-de-vigilance-9097343e-f2fc-11f1-9da8-b471bf7a4477), Ouest-France (recherche d'actualité), 08/12/2026
   > Trois associations ont mis en demeure le groupe Roullier, basé à Saint-Malo (Ille-et-Vilaine), pour ses activités dans la région de Gabès, en Tunisie. Elles estiment que l’entreprise n’a pas respecté ...
 
-### Normes, certifications & labels (2)
+### Normes, certifications & labels (1)
 
-- [Offre tardive de l'assureur : quand débute le doublement des intérêts ?](https://www.lemondedudroit.fr/deals/93096-cms-francis-lefebvre-conseil-tennaxia-acquisition-societe-traace-greentech-specialisee-gestion-empreinte-carbone.html?acm=_2037), Le Monde du Droit (recherche d'actualité), 01/12/2026
-  > CMS Francis Lefebvre a conseillé Tennaxia, leader des solutions logicielles de pilotage de la performance HSE et ESG, et ses associés, dans le cadre de l’acquisition de la greentech Traace. Il s’agit ...
 - [Aéronautique : Figeac Aéro Maroc renforce sa démarche environnementale](https://www.lenouvelliste.ma/aeronautique-figeac-aero-maroc-renforce-sa-demarche-environnementale/), lenouvelliste (recherche d'actualité), 08/12/2026
   > Figeac Aéro obtient la certification ISO 14001 pour son site de Casablanca et affiche un chiffre d’affaires semestriel record ...
-
-**Concurrents cités dans la presse :** Tennaxia (1)
 
 ## Concurrents
 
@@ -98,6 +96,20 @@ Du 1 au 8 décembre 2026 : 28 articles retenus, 2 appels d'offres et 7 changemen
 _Aucune annonce légale sur la période._
 
 ### Changements sur leurs sites
+
+**EcoVadis** (https://ecovadis.com)
+_Détecté le 10/12/2026 : 6 ligne(s) ajoutée(s), 8 retirée(s)._
+- ➕ Sustain 2027
+- ➕ Explore solutions for buyers
+- ➕ $3M - 874% ROI*
+- ➕ Download the Whitepaper
+- ➕ How the assessment works
+- ➕ How assessments work
+- ➖ Sustain ‘27
+- ➖ $3M - 874% ROI
+- ➖ Calculate your ROI
+- ➖ Start an assessment
+- ➖ Metric & reporting
 
 **Sweep** (https://www.sweep.net)
 _Détecté le 08/12/2026 : 1 ligne(s) ajoutée(s), 1 retirée(s)._
@@ -166,7 +178,7 @@ _Détecté le 06/12/2026 : 5 ligne(s) ajoutée(s), 0 retirée(s)._
 |---|---|---|---|
 | Agence Déclic | https://www.agence-declic.fr | 13/10/2026 | 2 |
 | BlueKanGo | https://www.bluekango.com | 12/10/2026 | 7 |
-| EcoVadis | https://ecovadis.com | 12/10/2026 | 6 |
+| EcoVadis | https://ecovadis.com | 12/10/2026 | 7 |
 | Goodwill Management | https://goodwill-management.com | 13/10/2026 | 4 |
 | ORKI | https://orki.green | 13/10/2026 | 4 |
 | Preventeo | https://www.preventeo.com | 12/10/2026 | 2 |
@@ -219,12 +231,15 @@ _Marché adressable en € : renseigner `market.annual_price_by_size_order` dans
 | Agriculture, sylviculture et pêche (A) | 260 | 27,0 |
 | Activités extra-territoriales (U) | 154 | 7,5 |
 
-### Appels d'offres publics QHSE / RSE (BOAMP, 2 sur la période)
+### Appels d'offres publics QHSE / RSE (BOAMP, 5 sur la période)
 
 | Date | Objet | Acheteur | Nature | Titulaire(s) |
 |---|---|---|---|---|
+| 10/12/2026 | [Appel d'offres en vue d'un accord-cadre à commandes de prestations de formation dans le do](https://www.boamp.fr/pages/avis/?q=idweb:26-118745) | Ville de Toulon | Résultat de marché | INST FORMATON PROFSECURITE TRAVAIL IFPST, Croix-Rouge française |
+| 10/12/2026 | [Acquisition de prestation de sécurité pour le système d'information de Manche Numérique, s](https://www.boamp.fr/pages/avis/?q=idweb:26-118676) | SM Manche Numérique | Résultat de marché | UNEAT, NOMIOS |
+| 09/12/2026 | [Prestation de Responsable des Systèmes de Sécurité de l’Information (RSSI) externalisé](https://www.boamp.fr/pages/avis/?q=idweb:26-118936) | SPL Aéroportuaire Régionale | Résultat de marché | — |
+| 09/12/2026 | [FOURNITURE, MISE EN OEUVRE ET EXPLOITATION D'UNE PLATEFORME DE VEILLE REGLEMENTAIRE EN MOD](https://www.boamp.fr/pages/avis/?q=idweb:26-118530) | ACTION LOGEMENT SERVICES | Avis de marché | — |
 | 06/12/2026 | [Accord-cadre mono-attributaire à bons de commande relatif aux prestations de vérifications](https://www.boamp.fr/pages/avis/?q=idweb:26-117634) | Service commande publique | Avis de marché | — |
-| 02/12/2026 | [Formation sécurité pour le personnel de la Métropole Rouen Normandie](https://www.boamp.fr/pages/avis/?q=idweb:26-116111) | Metropole Rouen Normandie | Avis de marché | — |
 
 ## Sinistralité AT/MP
 
@@ -245,61 +260,61 @@ Secteurs les plus exposés (indice de fréquence AT, 2024) :
 
 ## Sources et méthode
 
-Dernière collecte : 08/12/2026.
+Dernière collecte : 10/12/2026.
 
 | Volet | Source | État | Détail | Relevé le |
 |---|---|---|---|---|
-| Presse | Novethic | ✅ | lus 10, retenus 1, nouveaux 0 | 08/12/2026 |
-| Presse | L'Info Durable | ✅ | lus 20, retenus 0, nouveaux 0 | 08/12/2026 |
+| Presse | Novethic | ✅ | lus 10, retenus 1, nouveaux 0 | 10/12/2026 |
+| Presse | L'Info Durable | ✅ | lus 20, retenus 0, nouveaux 0 | 10/12/2026 |
 | Presse | Actu-Environnement | ✅ | lus 7, retenus 0, nouveaux 0 | 13/10/2026 |
-| Presse | Qualiblog | ✅ | lus 10, retenus 0, nouveaux 0 | 08/12/2026 |
-| Presse | L'Usine Nouvelle | ❌ | interdit par robots.txt : suivi manuel | 08/12/2026 |
-| Presse | Maddyness | ✅ | lus 10, retenus 0, nouveaux 0 | 08/12/2026 |
-| Presse | FrenchWeb | ✅ | lus 30, retenus 0, nouveaux 0 | 08/12/2026 |
-| Presse | CNIL | ✅ | lus 10, retenus 0, nouveaux 0 | 08/12/2026 |
-| Presse | ANACT | ✅ | lus 60, retenus 3, nouveaux 0 | 08/12/2026 |
-| Presse | Actu-Environnement (risques) | ✅ | lus 20, retenus 2, nouveaux 0 | 08/12/2026 |
-| Presse | Actu-Environnement (déchets) | ✅ | lus 20, retenus 2, nouveaux 0 | 08/12/2026 |
-| Presse | Actu-Environnement (énergie) | ✅ | lus 20, retenus 0, nouveaux 0 | 08/12/2026 |
-| Presse | Blog BlueKanGo | ✅ | lus 12, retenus 3, nouveaux 0 | 08/12/2026 |
-| Presse | Blog Preventeo | ✅ | lus 10, retenus 2, nouveaux 0 | 08/12/2026 |
-| Presse | Bing News (recherches) | ✅ | requêtes 42, lus 190, retenus 31, nouveaux 3, échecs 0 | 08/12/2026 |
-| Presse | Blog Utopies | ✅ | lus 0, retenus 0, nouveaux 0 | 08/12/2026 |
-| Presse | Blog Agence Déclic | ✅ | lus 10, retenus 2, nouveaux 0 | 08/12/2026 |
-| Concurrents | Red-on-line (https://www.red-on-line.com) | ✅ | inchangée | 08/12/2026 |
-| Concurrents | Preventeo (https://www.preventeo.com) | ✅ | inchangée | 08/12/2026 |
-| Concurrents | Tennaxia (https://www.tennaxia.com) | ❌ | accès refusé aux robots (403) : suivi manuel | 08/12/2026 |
-| Concurrents | BlueKanGo (https://www.bluekango.com) | ✅ | modifiée | 08/12/2026 |
-| Concurrents | Ennov (https://www.ennov.com) | ❌ | accès refusé aux robots (403) : suivi manuel | 08/12/2026 |
-| Concurrents | Qualios (https://www.qualios.com) | ✅ | inchangée | 08/12/2026 |
-| Concurrents | Greenly (https://www.greenly.earth) | ❌ | accès refusé aux robots (403) : suivi manuel | 08/12/2026 |
-| Concurrents | Sweep (https://www.sweep.net) | ✅ | modifiée | 08/12/2026 |
-| Concurrents | EcoVadis (https://ecovadis.com) | ✅ | inchangée | 08/12/2026 |
-| Concurrents | BODACC Red-on-line | ✅ | annonces 2, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC Preventeo | ✅ | annonces 3, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC Tennaxia | ✅ | annonces 0, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC BlueKanGo | ✅ | annonces 1, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC Ennov | ✅ | annonces 3, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC Qualios | ✅ | annonces 2, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC Qontinua | ✅ | annonces 0, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC Sweep | ✅ | annonces 0, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC EcoVadis | ✅ | annonces 4, nouvelles 0 | 08/12/2026 |
-| Concurrents | ZEI (https://zei-world.com) | ✅ | inchangée | 08/12/2026 |
-| Concurrents | ORKI (https://orki.green) | ✅ | inchangée | 08/12/2026 |
-| Concurrents | Goodwill Management (https://goodwill-management.com) | ✅ | inchangée | 08/12/2026 |
-| Concurrents | Utopies (https://utopies.com) | ✅ | inchangée | 08/12/2026 |
-| Concurrents | Agence Déclic (https://www.agence-declic.fr) | ✅ | inchangée | 08/12/2026 |
-| Concurrents | BODACC ZEI | ✅ | annonces 2, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC ORKI | ✅ | annonces 1, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC Goodwill Management | ✅ | annonces 1, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC Ecolearn | ✅ | annonces 2, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC Utopies | ✅ | annonces 0, nouvelles 0 | 08/12/2026 |
-| Concurrents | BODACC Agence Déclic | ✅ | annonces 1, nouvelles 0 | 08/12/2026 |
-| Marché | Assurance Maladie (taille du marché) | ❌ | HTTPError: 404 Client Error: Not Found for url: https://data.ameli.fr/api/explore/v2.1/catalog/datasets/entreprises-et-salaries-par-taille-d-entreprise-et-secteur-d-activite-naf-1-et-naf-5/records?sel | 08/12/2026 |
-| Marché | BOAMP (appels d'offres) | ✅ | avis 93, nouveaux 0 | 08/12/2026 |
-| Marché | France Travail (offres d'emploi) | ⏸ | non configuré (FT_CLIENT_ID / FT_CLIENT_SECRET absents) | 08/12/2026 |
-| AT/MP | Assurance Maladie (sinistralité) | ❌ | HTTPError: 404 Client Error: Not Found for url: https://data.ameli.fr/api/explore/v2.1/catalog/datasets/sinistralite-par-secteur-d-activite-concerne-naf-1/records?select=annee&order_by=annee+desc&limi | 08/12/2026 |
-| Réglementation | EUR-Lex | ❌ | ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90) | 08/12/2026 |
+| Presse | Qualiblog | ✅ | lus 10, retenus 0, nouveaux 0 | 10/12/2026 |
+| Presse | L'Usine Nouvelle | ❌ | interdit par robots.txt : suivi manuel | 10/12/2026 |
+| Presse | Maddyness | ✅ | lus 10, retenus 0, nouveaux 0 | 10/12/2026 |
+| Presse | FrenchWeb | ✅ | lus 30, retenus 1, nouveaux 1 | 10/12/2026 |
+| Presse | CNIL | ✅ | lus 10, retenus 0, nouveaux 0 | 10/12/2026 |
+| Presse | ANACT | ✅ | lus 60, retenus 3, nouveaux 0 | 10/12/2026 |
+| Presse | Actu-Environnement (risques) | ✅ | lus 20, retenus 3, nouveaux 0 | 10/12/2026 |
+| Presse | Actu-Environnement (déchets) | ✅ | lus 20, retenus 2, nouveaux 0 | 10/12/2026 |
+| Presse | Actu-Environnement (énergie) | ✅ | lus 20, retenus 1, nouveaux 0 | 10/12/2026 |
+| Presse | Blog BlueKanGo | ✅ | lus 12, retenus 3, nouveaux 0 | 10/12/2026 |
+| Presse | Blog Preventeo | ✅ | lus 10, retenus 2, nouveaux 0 | 10/12/2026 |
+| Presse | Bing News (recherches) | ✅ | requêtes 42, lus 193, retenus 34, nouveaux 6, échecs 0 | 10/12/2026 |
+| Presse | Blog Utopies | ✅ | lus 0, retenus 0, nouveaux 0 | 10/12/2026 |
+| Presse | Blog Agence Déclic | ✅ | lus 10, retenus 2, nouveaux 0 | 10/12/2026 |
+| Concurrents | Red-on-line (https://www.red-on-line.com) | ✅ | inchangée | 10/12/2026 |
+| Concurrents | Preventeo (https://www.preventeo.com) | ✅ | inchangée | 10/12/2026 |
+| Concurrents | Tennaxia (https://www.tennaxia.com) | ❌ | accès refusé aux robots (403) : suivi manuel | 10/12/2026 |
+| Concurrents | BlueKanGo (https://www.bluekango.com) | ✅ | inchangée | 10/12/2026 |
+| Concurrents | Ennov (https://www.ennov.com) | ❌ | accès refusé aux robots (403) : suivi manuel | 10/12/2026 |
+| Concurrents | Qualios (https://www.qualios.com) | ✅ | inchangée | 10/12/2026 |
+| Concurrents | Greenly (https://www.greenly.earth) | ❌ | accès refusé aux robots (403) : suivi manuel | 10/12/2026 |
+| Concurrents | Sweep (https://www.sweep.net) | ✅ | inchangée | 10/12/2026 |
+| Concurrents | EcoVadis (https://ecovadis.com) | ✅ | modifiée | 10/12/2026 |
+| Concurrents | BODACC Red-on-line | ✅ | annonces 2, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC Preventeo | ✅ | annonces 3, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC Tennaxia | ✅ | annonces 0, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC BlueKanGo | ✅ | annonces 1, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC Ennov | ✅ | annonces 3, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC Qualios | ✅ | annonces 2, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC Qontinua | ✅ | annonces 0, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC Sweep | ✅ | annonces 0, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC EcoVadis | ✅ | annonces 4, nouvelles 0 | 10/12/2026 |
+| Concurrents | ZEI (https://zei-world.com) | ✅ | inchangée | 10/12/2026 |
+| Concurrents | ORKI (https://orki.green) | ✅ | inchangée | 10/12/2026 |
+| Concurrents | Goodwill Management (https://goodwill-management.com) | ✅ | inchangée | 10/12/2026 |
+| Concurrents | Utopies (https://utopies.com) | ✅ | inchangée | 10/12/2026 |
+| Concurrents | Agence Déclic (https://www.agence-declic.fr) | ✅ | inchangée | 10/12/2026 |
+| Concurrents | BODACC ZEI | ✅ | annonces 2, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC ORKI | ✅ | annonces 1, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC Goodwill Management | ✅ | annonces 1, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC Ecolearn | ✅ | annonces 2, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC Utopies | ✅ | annonces 0, nouvelles 0 | 10/12/2026 |
+| Concurrents | BODACC Agence Déclic | ✅ | annonces 1, nouvelles 0 | 10/12/2026 |
+| Marché | Assurance Maladie (taille du marché) | ❌ | HTTPError: 404 Client Error: Not Found for url: https://data.ameli.fr/api/explore/v2.1/catalog/datasets/entreprises-et-salaries-par-taille-d-entreprise-et-secteur-d-activite-naf-1-et-naf-5/records?sel | 10/12/2026 |
+| Marché | BOAMP (appels d'offres) | ✅ | avis 95, nouveaux 4 | 10/12/2026 |
+| Marché | France Travail (offres d'emploi) | ⏸ | non configuré (FT_CLIENT_ID / FT_CLIENT_SECRET absents) | 10/12/2026 |
+| AT/MP | Assurance Maladie (sinistralité) | ❌ | HTTPError: 404 Client Error: Not Found for url: https://data.ameli.fr/api/explore/v2.1/catalog/datasets/sinistralite-par-secteur-d-activite-concerne-naf-1/records?select=annee&order_by=annee+desc&limi | 10/12/2026 |
+| Réglementation | EUR-Lex | ❌ | ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90) | 10/12/2026 |
 
 - **Presse** : flux RSS spécialisés et recherches d'actualité Bing News, robots.txt respecté ; seuls le titre, le lien et un court extrait sont conservés (droit voisin de la presse).
 - **Réglementation** : actes et propositions publiés sur EUR-Lex (point d'accès SPARQL de l'Office des publications), filtrés par sujets et textes de référence.
